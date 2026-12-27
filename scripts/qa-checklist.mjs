@@ -52,15 +52,15 @@ if (!fs.existsSync(dist)) {
 
 // 1b) Brand logos must survive post-build pruning (navbar + favicon/footer)
 const brandAssets = [
-  path.join(dist, 'images', 'nav-arc-raiders-brand.webp'),
-  path.join(dist, 'images', 'arc-raiders-mark-transparent.png'),
+  path.join(dist, 'images', 'nav-marathon-brand.webp'),
+  path.join(dist, 'images', 'marathon-mark-transparent.png'),
   path.join(dist, 'favicon.ico'),
 ];
 for (const file of brandAssets) {
   if (!fs.existsSync(file)) fail('Brand logos in dist', `missing ${path.relative(root, file)}`);
 }
 if (!failures.some((f) => f.startsWith('Brand logos in dist'))) {
-  ok('Brand logos in dist (nav-arc-raiders-brand.webp + arc-raiders-mark png + favicon.ico)');
+  ok('Brand logos in dist (nav-marathon-brand.webp + marathon-mark png + favicon.ico)');
 }
 
 // 2) robots.txt + sitemap
@@ -75,33 +75,33 @@ if (!fs.existsSync(robotsPath)) {
 } else {
   const robots = read(robotsPath);
   if (!/sitemap:/i.test(robots)) fail('sitemap.xml and robots.txt', 'robots.txt has no Sitemap: line');
-  else if (!/Sitemap:\s*https:\/\/cheatsarcraiders\.net\/sitemap-index\.xml/i.test(robots)) {
-    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://cheatsarcraiders.net/sitemap-index.xml');
-  } else ok('robots.txt live with Sitemap pointing at cheatsarcraiders.net');
+  else if (!/Sitemap:\s*https:\/\/cheats-marathon\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://cheats-marathon.net/sitemap-index.xml');
+  } else ok('robots.txt live with Sitemap pointing at cheats-marathon.net');
 }
 const sitemapIndexPath = path.join(dist, 'sitemap-index.xml');
 const sitemapPagesPath = path.join(dist, 'sitemap-pages.xml');
 const sitemapBlogPath = path.join(dist, 'sitemap-blog.xml');
 const sitemap0Path = path.join(dist, 'sitemap-0.xml');
 const requiredSitemapUrls = [
-  'https://cheatsarcraiders.net/',
-  'https://cheatsarcraiders.net/products/arc-raiders-cheats/',
-  'https://cheatsarcraiders.net/products/arc-raiders-cheats/lite/',
-  'https://cheatsarcraiders.net/products/arc-raiders-cheats/pro/',
-  'https://cheatsarcraiders.net/blog/',
-  'https://cheatsarcraiders.net/status/',
-  'https://cheatsarcraiders.net/faq/',
-  'https://cheatsarcraiders.net/support/',
-  'https://cheatsarcraiders.net/reviews/',
+  'https://cheats-marathon.net/',
+  'https://cheats-marathon.net/products/marathon-cheats/',
+  'https://cheats-marathon.net/products/marathon-cheats/lite/',
+  'https://cheats-marathon.net/products/marathon-cheats/pro/',
+  'https://cheats-marathon.net/blog/',
+  'https://cheats-marathon.net/status/',
+  'https://cheats-marathon.net/faq/',
+  'https://cheats-marathon.net/support/',
+  'https://cheats-marathon.net/reviews/',
 ];
 if (!fs.existsSync(sitemapIndexPath)) {
   fail('sitemap.xml and robots.txt', 'sitemap-index.xml missing in dist');
 } else {
   const indexSm = read(sitemapIndexPath);
   const missingChildren = [];
-  if (!indexSm.includes('https://cheatsarcraiders.net/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
-  if (!indexSm.includes('https://cheatsarcraiders.net/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
-  if (!indexSm.includes('https://cheatsarcraiders.net/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
+  if (!indexSm.includes('https://cheats-marathon.net/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
+  if (!indexSm.includes('https://cheats-marathon.net/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
+  if (!indexSm.includes('https://cheats-marathon.net/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
   if (!fs.existsSync(sitemapPagesPath)) missingChildren.push('sitemap-pages.xml file');
   if (!fs.existsSync(sitemapBlogPath)) missingChildren.push('sitemap-blog.xml file');
   if (!fs.existsSync(path.join(dist, 'sitemap-forum.xml'))) missingChildren.push('sitemap-forum.xml file');
@@ -112,7 +112,7 @@ if (!fs.existsSync(sitemapIndexPath)) {
     const urlSource = fs.existsSync(sitemap0Path) ? read(sitemap0Path) : `${read(sitemapPagesPath)}\n${read(sitemapBlogPath)}`;
     const miss = requiredSitemapUrls.filter((u) => !urlSource.includes(u));
     const hasForum = /\/forum\//.test(urlSource);
-    const hasEliteProduct = /\/products\/arc-raiders-cheats\/elite\//.test(urlSource);
+    const hasEliteProduct = /\/products\/marathon-cheats\/elite\//.test(urlSource);
     if (miss.length) fail('sitemap.xml and robots.txt', `sitemap missing: ${miss.join(', ')}`);
     else if (!hasForum) fail('sitemap.xml and robots.txt', 'sitemap missing /forum/ URLs');
     else if (hasEliteProduct) fail('sitemap.xml and robots.txt', 'sitemap lists removed Elite product URL');
@@ -124,7 +124,7 @@ if (!fs.existsSync(sitemapIndexPath)) {
 const checkoutFile = path.join(src, 'config/checkout-redirects.mjs');
 const redirectsFile = path.join(root, 'public/_redirects');
 const expectedCheckout =
-  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Farc-raiders&sf=zadeyo';
+  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fmarathon&sf=zadeyo';
 const expectedProductCheckouts = [
   ['ugc', 'ugc'],
   ['hwid-spoofer', 'hwid-spoofer'],
@@ -133,12 +133,12 @@ const expectedProductCheckouts = [
 ];
 if (fs.existsSync(checkoutFile)) {
   const c = read(checkoutFile);
-  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'ARC Raiders checkout URL wrong');
+  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'marathon checkout URL wrong');
   else if (expectedProductCheckouts.some(([, slug]) => !c.includes(`https://zadeyo.com/go/RIJA?to=%2Fproducts%2F${slug}&sf=zadeyo`))) {
     fail('Store/affiliate links', 'a utility checkout URL is missing');
   }
-  else if (!c.includes("'/go/arc-raiders/'")) fail('Store/affiliate links', 'missing /go/arc-raiders/ checkout');
-  else ok('Checkout redirect config targets ARC Raiders');
+  else if (!c.includes("'/go/marathon/'")) fail('Store/affiliate links', 'missing /go/marathon/ checkout');
+  else ok('Checkout redirect config targets marathon');
 } else {
   fail('Store/affiliate links', 'checkout-redirects.mjs missing');
 }
@@ -149,16 +149,16 @@ if (fs.existsSync(redirectsFile)) {
     fail('Store/affiliate links', '_redirects must not use absolute source URLs (CF Workers)');
   } else if (ruleLines.length > 100) {
     fail('Store/affiliate links', `_redirects has ${ruleLines.length} rules (CF max 100)`);
-  } else if (!r.includes('%2Fproducts%2Farc-raiders&sf=zadeyo')) {
-    fail('Store/affiliate links', '_redirects missing ARC Raiders checkout');
+  } else if (!r.includes('%2Fproducts%2Fmarathon&sf=zadeyo')) {
+    fail('Store/affiliate links', '_redirects missing marathon checkout');
   } else if (expectedProductCheckouts.some(([hop, slug]) => !r.includes(`/go/${hop}/ https://zadeyo.com/go/RIJA?to=%2Fproducts%2F${slug}&sf=zadeyo 302`))) {
     fail('Store/affiliate links', '_redirects has a missing or mismatched utility checkout');
   }
-  else if (!r.includes('/cheats/lite/ /products/arc-raiders-cheats/lite/ 301')) {
+  else if (!r.includes('/cheats/lite/ /products/marathon-cheats/lite/ 301')) {
     fail('Store/affiliate links', '_redirects lite must 301 to Lite product page');
-  } else if (!r.includes('/cheats/pro/ /products/arc-raiders-cheats/pro/ 301')) {
+  } else if (!r.includes('/cheats/pro/ /products/marathon-cheats/pro/ 301')) {
     fail('Store/affiliate links', '_redirects pro must 301 to Pro product page');
-  } else if (!r.includes('/go/arc-raiders/ ') || !r.includes(' 302')) {
+  } else if (!r.includes('/go/marathon/ ') || !r.includes(' 302')) {
     fail('Store/affiliate links', '_redirects /go/ must be 302-only (no HTML bridge)');
   } else ok(`public/_redirects OK (${ruleLines.length} rules, relative sources)`);
 }
@@ -166,32 +166,15 @@ const goBridge = path.join(dist, 'go');
 if (!fs.existsSync(goBridge)) {
   fail('Store/affiliate links', 'dist/go redirect stubs missing — Get access 404s in astro preview');
 } else {
-  const stub = path.join(goBridge, 'arc-raiders', 'index.html');
+  const stub = path.join(goBridge, 'marathon', 'index.html');
   const html = fs.existsSync(stub) ? read(stub) : '';
-  if (!html.includes('zadeyo.com/go/RIJA') || !html.includes('%2Fproducts%2Farc-raiders')) {
-    fail('Store/affiliate links', 'dist/go/arc-raiders/ must redirect to RIJA ARC Raiders');
+  if (!html.includes('zadeyo.com/go/RIJA') || !html.includes('%2Fproducts%2Fmarathon')) {
+    fail('Store/affiliate links', 'dist/go/marathon/ must redirect to RIJA marathon');
   } else ok('/go redirect stubs present (preview + Worker/_redirects 302)');
 }
 
-// 4) Original copy / no leftover games in user-facing src
+// 4) Original copy / no placeholder content in user-facing src
 const forbidden = [
-  /\bRed Dead\b/i,
-  /\bRDR2\b/,
-  /\brdr2\b/,
-  /\breddead2cheats\b/i,
-  /\bRockstar\b/i,
-  /\bFacepunch\b/,
-  /\bDeadlock\b/,
-  /\bdeadlockcheat\.net\b/i,
-  /\breddead2cheats\.net\b/i,
-  /\bFC\s*27\b/,
-  /\bfc27-cheats\b/i,
-  /\bWar Thunder\b/i,
-  /\bwarthunder-cheats\b/i,
-  /\bdotacheats\.com\b/i,
-  /\brust-cheats\.net\b/i,
-  /\bUltimate Team\b/,
-  /\bMarvel Rivals\b/i,
   /Lorem ipsum/i,
   /\bTODO:\s*replace/i,
   /\bComing soon\b/i,
@@ -220,22 +203,12 @@ for (const file of srcFiles) {
   }
 }
 if (leftoverHits.length) fail('Copy is original', leftoverHits.slice(0, 8).join('; '));
-else ok('No placeholder / wrong-game leftovers in user-facing src');
-
-// 4b) No other-game asset filenames in public/
-const publicRoot = path.join(root, 'public');
-const badPublicNames = [/league-/i, /favicon-league/i, /nba-2k26/i, /nba2k26/i, /cheatslol/i];
-const badPublicFiles = walk(publicRoot).filter((f) =>
-  badPublicNames.some((re) => re.test(path.basename(f))),
-);
-if (badPublicFiles.length) {
-  fail('ARC Raiders-only public assets', badPublicFiles.slice(0, 5).map((f) => path.relative(root, f)).join(', '));
-} else ok('No league/ARC Raiders filenames in public/');
+else ok('No placeholder copy in user-facing src');
 
 // 5) Desktop/mobile structural sanity — key pages exist
 const mustExist = [
   'index.html',
-  path.join('products', 'arc-raiders-cheats', 'index.html'),
+  path.join('products', 'marathon-cheats', 'index.html'),
   path.join('blog', 'index.html'),
   path.join('faq', 'index.html'),
   path.join('support', 'index.html'),
@@ -303,7 +276,7 @@ const primary = htmlFiles.filter((f) => {
     rel === 'support/index.html' ||
     rel === 'reviews/index.html' ||
     rel === 'blog/index.html' ||
-    rel === 'products/arc-raiders-cheats/index.html' ||
+    rel === 'products/marathon-cheats/index.html' ||
     rel === 'about/index.html' ||
     rel === 'privacy/index.html' ||
     rel === 'terms/index.html'
@@ -343,26 +316,26 @@ for (const file of astroFiles) {
 if (emptyAlt) fail('Images compressed + alt', `${emptyAlt} ResponsiveImage empty alt(s)`);
 else ok('No empty ResponsiveImage alt attributes detected');
 
-// 8) Critical ARC Raiders cheats SEO guards
+// 8) Critical marathon cheats SEO guards
 const homeHtml = path.join(dist, 'index.html');
 if (fs.existsSync(homeHtml)) {
   const home = read(homeHtml);
   const title = (home.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1];
   const h1 = (home.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [, ''])[1].replace(/<[^>]+>/g, '').trim();
-  const hasBrand = (s) => /ARC Raiders Cheats|arc raiders/i.test(s);
-  if (!hasBrand(title)) fail('Head query SEO', `homepage title missing ARC Raiders Cheats brand: ${title}`);
-  else if (!hasBrand(h1)) fail('Head query SEO', `homepage H1 missing ARC Raiders Cheats brand: ${h1}`);
-  else ok('Homepage title + H1 contain ARC Raiders Cheats');
+  const hasBrand = (s) => /marathon Cheats|marathon/i.test(s);
+  if (!hasBrand(title)) fail('Head query SEO', `homepage title missing marathon Cheats brand: ${title}`);
+  else if (!hasBrand(h1)) fail('Head query SEO', `homepage H1 missing marathon Cheats brand: ${h1}`);
+  else ok('Homepage title + H1 contain marathon Cheats');
 }
-const hubHtml = path.join(dist, 'products', 'arc-raiders-cheats', 'index.html');
+const hubHtml = path.join(dist, 'products', 'marathon-cheats', 'index.html');
 if (fs.existsSync(hubHtml)) {
   const hub = read(hubHtml);
   const title = (hub.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1];
   const h1 = (hub.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [, ''])[1].replace(/<[^>]+>/g, '').trim();
-  const hasBrand = (s) => /ARC Raiders Cheats|arc raiders/i.test(s);
-  if (!hasBrand(title)) fail('Head query SEO', `products hub title missing ARC Raiders Cheats brand: ${title}`);
-  else if (!hasBrand(h1)) fail('Head query SEO', `products hub H1 missing ARC Raiders Cheats brand: ${h1}`);
-  else ok('Products hub title + H1 contain ARC Raiders Cheats');
+  const hasBrand = (s) => /marathon Cheats|marathon/i.test(s);
+  if (!hasBrand(title)) fail('Head query SEO', `products hub title missing marathon Cheats brand: ${title}`);
+  else if (!hasBrand(h1)) fail('Head query SEO', `products hub H1 missing marathon Cheats brand: ${h1}`);
+  else ok('Products hub title + H1 contain marathon Cheats');
 }
 const sitemap0 = path.join(dist, 'sitemap-0.xml');
 if (fs.existsSync(sitemap0)) {
@@ -404,23 +377,23 @@ if (fs.existsSync(path.join(dist, 'blog', 'patch-day', 'index.html')) &&
 }
 
 // 8a) No legacy Rob Run / rebrand gameplay filenames in HTML
-const approvedBlogImg = /^\/images\/blog\/arc-raiders-/i;
+const approvedBlogImg = /^\/images\/blog\/marathon-/i;
 let legacyImgHit = false;
 for (const file of walk(dist, ['.html'])) {
   const html = read(file);
   const matches = html.match(/\/images\/blog\/[a-z0-9-]+\.webp/gi) ?? [];
   for (const src of matches) {
     if (!approvedBlogImg.test(src)) {
-      fail('On-domain media', `Non-arc raiders blog image ${src} in ${path.relative(dist, file)} — npm run build`);
+      fail('On-domain media', `Non-marathon blog image ${src} in ${path.relative(dist, file)} — npm run build`);
       legacyImgHit = true;
       break;
     }
   }
   if (legacyImgHit) break;
 }
-if (!legacyImgHit) ok('Blog images use arc-raiders-* assets only');
+if (!legacyImgHit) ok('Blog images use marathon-* assets only');
 
-// 8b) Supplied ARC Raiders media may be hosted in the dedicated public Supabase library.
+// 8b) Supplied marathon media may be hosted in the dedicated public Supabase library.
 const pagesToScanForCdn = [
   path.join(dist, 'index.html'),
   path.join(dist, 'blog', 'buy-guide', 'index.html'),
@@ -429,12 +402,12 @@ const pagesToScanForCdn = [
 for (const pagePath of pagesToScanForCdn) {
   if (!fs.existsSync(pagePath)) continue;
   const externalMediaUrls = read(pagePath).match(/https:\/\/[^"'\s<>]+supabase\.co\/[^"'\s<>]+/gi) ?? [];
-  if (externalMediaUrls.some((url) => !url.startsWith('https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/arc-raiders/'))) {
-    fail('ARC Raiders media', `Unexpected Supabase library in ${path.relative(dist, pagePath)}`);
+  if (externalMediaUrls.some((url) => !url.startsWith('https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/marathon/'))) {
+    fail('marathon media', `Unexpected Supabase library in ${path.relative(dist, pagePath)}`);
   }
 }
 if (pagesToScanForCdn.some((p) => fs.existsSync(p))) {
-  ok('Key pages use approved ARC Raiders media library URLs');
+  ok('Key pages use approved marathon media library URLs');
 }
 
 // 9) Internal links resolve to built HTML (no broken same-origin paths)

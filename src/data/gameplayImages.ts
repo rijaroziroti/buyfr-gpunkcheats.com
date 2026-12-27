@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase arc raiders shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase marathon shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('arc-raiders-raid-5')),
-  vehicleEsp: fromMedia(blogMediaById('arc-raiders-raid-4')),
-  combatOverlay: fromMedia(blogMediaById('arc-raiders-raid-2')),
-  aimbotFov: fromMedia(blogMediaById('arc-raiders-raid-6')),
-  airEsp: fromMedia(blogMediaById('arc-raiders-raid-1')),
-  groundEsp: fromMedia(blogMediaById('arc-raiders-raid-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('arc-raiders-raid-7')),
-  hackResults: fromMedia(blogMediaById('arc-raiders-raid-2')),
-  menuVisuals: fromMedia(blogMediaById('arc-raiders-raid-3')),
-  menuWorld: fromMedia(blogMediaById('arc-raiders-raid-5')),
-  menuAimbot: fromMedia(blogMediaById('arc-raiders-raid-6')),
-  menuMisc: fromMedia(blogMediaById('arc-raiders-raid-1')),
+  espMapOverlay: fromMedia(blogMediaById('marathon-raid-5')),
+  vehicleEsp: fromMedia(blogMediaById('marathon-raid-4')),
+  combatOverlay: fromMedia(blogMediaById('marathon-raid-2')),
+  aimbotFov: fromMedia(blogMediaById('marathon-raid-6')),
+  airEsp: fromMedia(blogMediaById('marathon-raid-1')),
+  groundEsp: fromMedia(blogMediaById('marathon-raid-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('marathon-raid-7')),
+  hackResults: fromMedia(blogMediaById('marathon-raid-2')),
+  menuVisuals: fromMedia(blogMediaById('marathon-raid-3')),
+  menuWorld: fromMedia(blogMediaById('marathon-raid-5')),
+  menuAimbot: fromMedia(blogMediaById('marathon-raid-6')),
+  menuMisc: fromMedia(blogMediaById('marathon-raid-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

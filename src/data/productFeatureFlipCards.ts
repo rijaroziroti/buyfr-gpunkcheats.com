@@ -38,7 +38,7 @@ export const PRODUCT_FEATURE_FLIP_CARDS: ProductFeatureFlipCard[] = [
     viz: 'vision',
     href: `${PRODUCT_BASE}lite/`,
     bullets: [
-      { title: 'Enemy outlines', desc: 'Boxes and skeletons on raiders through smoke and debris.' },
+      { title: 'Enemy outlines', desc: 'Boxes and skeletons on Marathon through smoke and debris.' },
       { title: 'Distance labels', desc: 'Meters on screen so you know when a third party is close.' },
       { title: 'Loot alerts', desc: 'Mark crates and objectives you care about on the way out.' },
     ],

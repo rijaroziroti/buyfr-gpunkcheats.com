@@ -10,125 +10,125 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'ARC Raiders Cheats & Hacks for PC | ESP & Status',
+    title: 'marathon Cheats & Hacks for PC | ESP & Status',
     description:
-      'Get ARC Raiders cheats on PC—raid ESP, loot intel & soft aim. Check live loader status after Denuvo patches, then buy Lite or Pro when Online.',
-    h1: 'ARC Raiders Cheats',
-    h2: 'ESP, Loot Intel & Aim Assist',
+      'Get marathon cheats on PC—raid ESP, loot intel & soft aim. Check live loader status after Denuvo patches, then buy Lite or Pro when Online.',
+    h1: 'Marathon Cheats',
+    h2: 'ESP, Soft Aim, Loot ESP & Spoofer',
   },
-  '/products/arc-raiders-cheats/': {
-    title: 'Buy Cheats for ARC Raiders | ESP, Pro & Utilities',
+  '/products/marathon-cheats/': {
+    title: 'Buy Cheats for marathon | ESP, Pro & Utilities',
     description:
-      'Shop ARC Raiders cheats on Windows—compare Lite ESP, Pro aim assist and utilities. Confirm undetected status and delivery before checkout today.',
-    h1: 'Buy ARC Raiders Cheats',
+      'Shop marathon cheats on Windows—compare Lite ESP, Pro aim assist and utilities. Confirm undetected status and delivery before checkout today.',
+    h1: 'Buy marathon Cheats',
     h2: 'ESP, Aim Features & Utilities',
   },
-  '/products/arc-raiders-cheats/lite/': {
-    title: 'Buy Undetected ARC Raiders ESP | Lite Tier',
+  '/products/marathon-cheats/lite/': {
+    title: 'Buy Undetected marathon ESP | Lite Tier',
     description:
-      'Buy undetected ARC Raiders ESP on Lite—player boxes, loot containers & 2D radar for raids. Check Online status before your first extraction run.',
-    h1: 'ARC Raiders ESP Cheats for PC',
+      'Buy undetected marathon ESP on Lite—player boxes, loot containers & 2D radar for raids. Check Online status before your first extraction run.',
+    h1: 'marathon ESP Cheats for PC',
   },
-  '/products/arc-raiders-cheats/pro/': {
-    title: 'ARC Raiders Pro Cheats | Aim Assist & ESP',
+  '/products/marathon-cheats/pro/': {
+    title: 'marathon Pro Cheats | Aim Assist & ESP',
     description:
-      'ARC Raiders Pro adds aim assist, triggerbot options and ESP on PC. Review modules, Windows setup and loader status before you upgrade from Lite.',
-    h1: 'ARC Raiders Pro Cheats: Aim Assist & ESP',
+      'marathon Pro adds aim assist, triggerbot options and ESP on PC. Review modules, Windows setup and loader status before you upgrade from Lite.',
+    h1: 'marathon Pro Cheats: Aim Assist & ESP',
   },
-  '/products/arc-raiders-cheats/unlock-all/': {
-    title: 'ARC Raiders Skin Changer | Local Preview Tool',
+  '/products/marathon-cheats/unlock-all/': {
+    title: 'marathon Skin Changer | Local Preview Tool',
     description:
-      'Preview ARC Raiders skins on your PC—learn what capture tools show vs real inventory. Read limits and stream caveats before buying the skin changer.',
-    h1: 'ARC Raiders Skin Changer',
+      'Preview marathon skins on your PC—learn what capture tools show vs real inventory. Read limits and stream caveats before buying the skin changer.',
+    h1: 'marathon Skin Changer',
   },
-  '/products/arc-raiders-cheats/hwid-spoofer/': {
-    title: 'ARC Raiders HWID Spoofer | Denuvo Hardware Ban',
+  '/products/marathon-cheats/hwid-spoofer/': {
+    title: 'marathon HWID Spoofer | Denuvo Hardware Ban',
     description:
-      'ARC Raiders HWID spoofer for Denuvo hardware locks—session workflow, BIOS virtualization & loader order. Separate from account-only ban recovery.',
-    h1: 'ARC Raiders HWID Spoofer for Hardware Bans',
+      'marathon HWID spoofer for Denuvo hardware locks—session workflow, BIOS virtualization & loader order. Separate from account-only ban recovery.',
+    h1: 'marathon HWID Spoofer for Hardware Bans',
   },
-  '/products/arc-raiders-cheats/ugc/': {
-    title: 'ARC Raiders Ban Appeal Tools | UGC Recovery',
+  '/products/marathon-cheats/ugc/': {
+    title: 'marathon Ban Appeal Tools | UGC Recovery',
     description:
-      'Draft ARC Raiders ban appeals with timelines, screenshots & notes. UGC recovery tools organize evidence—they do not promise a platform unban.',
-    h1: 'ARC Raiders Ban Appeal & Account Recovery',
+      'Draft marathon ban appeals with timelines, screenshots & notes. UGC recovery tools organize evidence—they do not promise a platform unban.',
+    h1: 'marathon Ban Appeal & Account Recovery',
   },
-  '/products/arc-raiders-cheats/utilities/': {
-    title: 'ARC Raiders Utilities | Spoofer, UGC & DMA',
+  '/products/marathon-cheats/utilities/': {
+    title: 'Marathon DMA Setup & Requirements | Utilities',
     description:
-      'Compare ARC Raiders HWID spoofer, UGC appeal kits and Cloud DMA options. Match hardware vs account recovery, then verify status before checkout.',
-    h1: 'ARC Raiders Cheat Utilities: Spoofer & Recovery',
+      'Compare Marathon DMA with a spoofer or appeal tool. DMA needs a second PC and compatible hardware; confirm your setup before checkout.',
+    h1: 'marathon Cheat Utilities: Spoofer & Recovery',
   },
-  '/products/arc-raiders-cheats/details/': {
-    title: 'ARC Raiders Cheats Pricing | Plans & Delivery',
+  '/products/marathon-cheats/details/': {
+    title: 'marathon Cheats Pricing | Plans & Delivery',
     description:
-      'See ARC Raiders cheat pricing, Lite vs Pro plans & portal delivery. Compare modules and check loader status the same day you intend to purchase.',
-    h1: 'ARC Raiders Cheats Pricing & Checkout',
+      'See marathon cheat pricing, Lite vs Pro plans & portal delivery. Compare modules and check loader status the same day you intend to purchase.',
+    h1: 'marathon Cheats Pricing & Checkout',
     h2: 'Modules included & secure delivery',
   },
   '/blog/': {
-    title: 'ARC Raiders Cheat Guides | ESP, Aimbot & Setup',
+    title: 'marathon Cheat Guides | ESP, Aimbot & Setup',
     description:
-      'Expert ARC Raiders guides—world ESP, triggerbot tuning, loot filters, HWID recovery & patch-day checks for Windows PC. Deep docs, one topic each.',
-    h1: 'ARC Raiders Guides',
+      'Expert marathon guides—world ESP, triggerbot tuning, loot filters, HWID recovery & patch-day checks for Windows PC. Deep docs, one topic each.',
+    h1: 'marathon cheats Guides',
     h2: 'ESP, aim features & patch-day setup',
   },
   '/forum/': {
-    title: 'ARC Raiders Forum | ESP, Aim & Loader Help',
+    title: 'marathon Forum | ESP, Aim & Loader Help',
     description:
-      'Ask buyers about ARC Raiders ESP layouts, aim modules, post-patch pauses & spoofer setup. Forum threads link to official guides and live status.',
-    h1: 'ARC Raiders Forum',
+      'Ask buyers about marathon ESP layouts, aim modules, post-patch pauses & spoofer setup. Forum threads link to official guides and live status.',
+    h1: 'marathon Forum',
     h2: 'Gameplay Discussions & Support',
   },
   '/reviews/': {
-    title: 'ARC Raiders Reviews | Verified Buyer Feedback',
+    title: 'marathon Reviews | Verified Buyer Feedback',
     description:
-      'Read ARC Raiders reviews on loader setup, ESP clarity, aim tuning & support after patches. Filter by Lite, Pro, utilities, rating, or date.',
-    h1: 'ARC Raiders Reviews',
+      'Read marathon reviews on loader setup, ESP clarity, aim tuning & support after patches. Filter by Lite, Pro, utilities, rating, or date.',
+    h1: 'marathon Reviews',
     h2: 'Buyer ratings and feedback',
   },
   '/faq/': {
-    title: 'ARC Raiders Cheats FAQ | Tiers & Ban Risk',
+    title: 'marathon Cheats FAQ | Tiers & Ban Risk',
     description:
-      'ARC Raiders cheats FAQ—Lite vs Pro, checkout, Windows specs, HWID vs account bans & when to pause after patches. Read before you pay.',
-    h1: 'ARC Raiders Cheats FAQ',
+      'marathon cheats FAQ—Lite vs Pro, checkout, Windows specs, HWID vs account bans & when to pause after patches. Read before you pay.',
+    h1: 'marathon Cheats FAQ',
     h2: 'Setup, loader & recovery',
   },
   '/terms/': {
-    title: 'Terms of Sale | ARC Raiders Cheats Store',
+    title: 'Terms of Sale | marathon Cheats Store',
     description:
-      'Terms for ARC Raiders cheat licenses—digital delivery, refunds, acceptable use & chargebacks. Review before checkout on cheatsarcraiders.net.',
-    h1: 'ARC Raiders Cheats Terms of Sale',
+      'Terms for marathon cheat licenses—digital delivery, refunds, acceptable use & chargebacks. Review before checkout on cheats-marathon.net.',
+    h1: 'marathon Cheats Terms of Sale',
   },
   '/about/': {
-    title: 'About cheatsarcraiders.net | ARC Raiders Store',
+    title: 'About cheats-marathon.net | marathon Store',
     description:
-      'Who runs cheatsarcraiders.net—ARC Raiders product guides, loader status policy, support channels & how we write honest compatibility copy.',
-    h1: 'About Buy ARC Raiders Cheats',
+      'Who runs cheats-marathon.net—marathon product guides, loader status policy, support channels & how we write honest compatibility copy.',
+    h1: 'About Buy marathon Cheats',
   },
   '/status/': {
-    title: 'ARC Raiders Cheat Status | Loader & Undetected',
+    title: 'marathon Cheat Status | Loader & Undetected',
     description:
-      'Live ARC Raiders cheat status—Online, Updating or Offline per product. Check undetected labels after Denuvo, Anybrain or patch-day before launch.',
-    h1: 'ARC Raiders Cheats Loader Status',
+      'Live marathon cheat status—Online, Updating or Offline per product. Check undetected labels after Denuvo, Anybrain or patch-day before launch.',
+    h1: 'marathon Cheats Loader Status',
   },
   '/support/': {
-    title: 'ARC Raiders Support | Loader & Checkout Help',
+    title: 'marathon Support | Loader & Checkout Help',
     description:
-      'Contact ARC Raiders cheat support for loader access, checkout and setup errors. Bring order ID, game version and the exact error text for faster help.',
-    h1: 'ARC Raiders Cheats Support',
+      'Contact marathon cheat support for loader access, checkout and setup errors. Bring order ID, game version and the exact error text for faster help.',
+    h1: 'marathon Cheats Support',
     h2: 'Loader, checkout & setup help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | cheatsarcraiders.net',
+    title: 'Privacy Policy | cheats-marathon.net',
     description:
-      'Privacy policy for cheatsarcraiders.net—analytics, support tickets & checkout partner data. See what we collect and how to request deletion.',
+      'Privacy policy for cheats-marathon.net—analytics, support tickets & checkout partner data. See what we collect and how to request deletion.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | ARC Raiders Cheats',
+    title: 'Page Not Found | marathon Cheats',
     description:
-      'That ARC Raiders URL is missing. Return home for cheats & ESP, open guides, check loader status, or contact support for checkout help.',
+      'That marathon URL is missing. Return home for cheats & ESP, open guides, check loader status, or contact support for checkout help.',
     h1: 'Page not found',
   },
 };

@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker: 301 www/http → https://cheatsarcraiders.net,
+ * Cloudflare Worker: 301 www/http → https://cheats-marathon.net,
  * 302 /go/* checkout hops, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
@@ -9,7 +9,7 @@ export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'cheatsarcraiders.net';
+const CANONICAL_HOST = 'cheats-marathon.net';
 function needsHostRedirect(request: Request, url: URL): boolean {
   const host = url.hostname.toLowerCase();
   const onCanonical = host === CANONICAL_HOST || host === `www.${CANONICAL_HOST}`;

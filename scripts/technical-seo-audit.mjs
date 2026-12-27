@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const ORIGIN = 'https://cheatsarcraiders.net';
+const ORIGIN = 'https://cheats-marathon.net';
 
 const checks = [];
 
@@ -56,7 +56,7 @@ function loadSitemapPageUrls() {
     for (const m of raw.matchAll(/<loc>([^<]+)<\/loc>/g)) {
       try {
         const u = new URL(m[1]);
-        if (u.hostname === 'cheatsarcraiders.net') urls.add(u.pathname);
+        if (u.hostname === 'cheats-marathon.net') urls.add(u.pathname);
       } catch {
         /* skip */
       }
@@ -80,8 +80,8 @@ const robotsPath = path.join(dist, 'robots.txt');
 if (!fs.existsSync(robotsPath)) fail('robots', 'robots.txt published');
 else {
   const robots = fs.readFileSync(robotsPath, 'utf8');
-  if (!/Sitemap:\s*https:\/\/cheatsarcraiders\.net\/sitemap-index\.xml/i.test(robots)) {
-    fail('robots', 'Sitemap URL uses https://cheatsarcraiders.net', 'Wrong or missing Sitemap line');
+  if (!/Sitemap:\s*https:\/\/cheats-marathon\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('robots', 'Sitemap URL uses https://cheats-marathon.net', 'Wrong or missing Sitemap line');
   } else pass('robots', 'Sitemap directive (HTTPS .net)');
   if (!/Disallow:\s*\/go\//i.test(robots)) fail('robots', 'Disallow /go/ for checkout hops');
   else pass('robots', 'Checkout /go/ disallowed');
@@ -128,9 +128,9 @@ for (const file of htmlFiles) {
       html.match(/href=["']([^"']+)["'][^>]+hreflang=["']x-default["']/i))?.[1] ?? '';
 
   if (canonical.startsWith('http://')) httpCanonical.push(pathname);
-  if (canonical.includes('cheatsarcraiders.net') && canonical.startsWith('https://')) {
+  if (canonical.includes('cheats-marathon.net') && canonical.startsWith('https://')) {
     /* ok */
-  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://cheatsarcraiders.net')) {
+  } else if (!isGo && !noindex && canonical && !canonical.startsWith('https://cheats-marathon.net')) {
     if (isGo) {
       /* external checkout canonical expected */
     } else if (noindex && pathname === '/blog/elite/') {
@@ -181,7 +181,7 @@ for (const file of htmlFiles) {
   }
   for (const block of ldScripts) {
     const json = block.replace(/<script[^>]*>/i, '').replace(/<\/script>/i, '');
-    if (json.includes('http://cheatsarcraiders')) httpUrls++;
+    if (json.includes('http://cheats-marathon')) httpUrls++;
     try {
       const data = JSON.parse(json);
       if (!data['@context']?.includes('schema.org')) {

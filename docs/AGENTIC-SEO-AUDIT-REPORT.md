@@ -1,4 +1,4 @@
-# Agentic SEO Audit — cheatsarcraiders.net
+# Agentic SEO Audit — cheats-marathon.net
 
 Generated: 2026-12-24
 

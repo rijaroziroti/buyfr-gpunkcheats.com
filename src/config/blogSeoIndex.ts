@@ -2,16 +2,11 @@
  * Thin or supporting blog URLs: noindex + canonical to the primary guide (avoids cannibalization).
  */
 export const BLOG_CANONICAL_ALIASES: Record<string, string> = {
-  elite: '/blog/lite-vs-pro/',
-  'arc-raiders-patch-day-checklist': '/blog/patch-day/',
-  'buy-arc-raiders-combat-assist-ranked': '/blog/buy-guide/',
-  'undetected-arc-raiders-cheats': '/blog/are-arc-raiders-cheats-safe/',
-  'arc-raiders-combat-assist-silent-magic-bullet': '/blog/recoil/',
-  'arc-raiders-resources-aim': '/blog/recoil/',
-  'arc-raiders-esp-ESP': '/blog/esp/',
-  'arc-raiders-anti-cheat-undetected': '/blog/are-arc-raiders-cheats-safe/',
-  dupe: '/blog/free/',
-  roles: '/blog/bones/',
+  'buy-marathon-combat-assist-ranked': '/blog/buy-guide/',
+  'marathon-combat-assist-silent-magic-bullet': '/blog/recoil/',
+  'marathon-resources-aim': '/blog/recoil/',
+  'marathon-esp-ESP': '/blog/esp/',
+  roles: '/blog/lite-vs-pro/',
   vehicles: '/blog/map-overlay/',
   cameras: '/blog/fov/',
 };

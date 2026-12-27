@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://cheatsarcraiders.net';
+const ORIGIN = 'https://cheats-marathon.net';
 const failures = [];
 const passes = [];
 
@@ -95,14 +95,15 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/cheatsarcraiders\.net\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://cheatsarcraiders.net/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (cheatsarcraiders.net)');
+if (!/Sitemap:\s*https:\/\/cheats-marathon\.net\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://cheats-marathon.net/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (cheats-marathon.net)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
-if (!/https:\/\/cheatsarcraiders\.net\//.test(llms) || /https:\/\/(?:cheat-arc raiders\.net|cheats-arc raiders\.net|cheatslol\.com|cheatsarcraiders\.(?:com))\//.test(llms)) {
-  fail('llms.txt', 'must use cheatsarcraiders.net only (no other cheat domains)');
-} else if (/\/products\/arc-raiders-cheats\/elite\//.test(llms)) {
+const llmsHosts = [...llms.matchAll(/https?:\/\/([^/\s)]+)/g)].map((match) => match[1].toLowerCase());
+if (!llmsHosts.includes('cheats-marathon.net') || llmsHosts.some((host) => host !== 'cheats-marathon.net')) {
+  fail('llms.txt', 'must use cheats-marathon.net only (no other cheat domains)');
+} else if (/\/products\/marathon-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
 

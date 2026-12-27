@@ -1,8 +1,8 @@
-# cheatsarcraiders.net — ARC Raiders Cheats
+# cheats-marathon.net — marathon Cheats
 
-Storefront for **ARC Raiders** on Windows PC: product information, guides, reviews, and availability updates.
+Storefront for **marathon** on Windows PC: product information, guides, reviews, and availability updates.
 
-- **Domain:** [cheatsarcraiders.net](https://cheatsarcraiders.net)
+- **Domain:** [cheats-marathon.net](https://cheats-marathon.net)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` → static output in `dist/`
 - **QA:** `npm run qa:full` (build + SEO/indexing checks)

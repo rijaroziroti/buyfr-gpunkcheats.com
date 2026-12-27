@@ -11,6 +11,8 @@ interface Props {
   titleId?: string;
   showFilters?: boolean;
   filterTopics?: FaqTopic[];
+  controlStyle?: 'plus' | 'chevron';
+  showItemIcons?: boolean;
   centered?: boolean;
   /** FAQ column alignment (product pages use left) */
   contentAlign?: 'left' | 'center';
@@ -26,6 +28,8 @@ const {
   titleId = 'faq-heading',
   showFilters = false,
   filterTopics,
+  controlStyle = 'plus',
+  showItemIcons = false,
   centered = false,
   contentAlign = 'center',
   id: sectionId,
@@ -52,7 +56,7 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'p
   aria-labelledby={titleId}
   data-faq-section={showFilters ? '' : undefined}
 >
-  <div class="mx-auto max-w-3xl px-5">
+  <div class="mx-auto max-w-5xl px-5">
     <SectionHeader
       eyebrow={eyebrow}
       title={title}
@@ -92,11 +96,15 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'p
         items.map((faq) => (
           <details class="faq-disclosure border-b border-border" data-faq-topic={faq.topic}>
             <summary class="faq-disclosure__summary">
-              <h3 class="m-0 flex flex-1 items-center gap-2 text-left text-base font-medium leading-snug">
-                <Icon name={faq.icon} size={16} class="shrink-0" />
+              <h3 class="m-0 flex flex-1 items-center gap-3 text-left text-base font-semibold leading-snug md:text-lg">
+                {showItemIcons && <Icon name={faq.icon} size={18} class="shrink-0" aria-hidden="true" />}
                 <span>{faq.q}</span>
               </h3>
-              <Icon name="chevronDown" size={18} class="faq-disclosure__chevron shrink-0 opacity-70" aria-hidden="true" />
+              {controlStyle === 'chevron' ? (
+                <Icon name="chevronDown" size={20} class="faq-disclosure__chevron shrink-0" aria-hidden="true" />
+              ) : (
+                <span class="faq-disclosure__toggle" aria-hidden="true"></span>
+              )}
             </summary>
             <div
               class="faq-disclosure__panel prose prose-sm dark:prose-invert max-w-none pb-4 text-muted-foreground"
@@ -118,10 +126,11 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'p
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+    min-height: 5.5rem;
     border-radius: var(--radius-md);
-    padding: 1rem 0;
+    padding: 1.45rem 1rem;
     font-weight: 500;
-    transition: color 0.2s ease;
+    transition: color 0.2s ease, background-color 0.2s ease;
   }
 
   .faq-disclosure__summary::-webkit-details-marker {
@@ -129,14 +138,51 @@ const filters = filterTopics ?? (['all', 'plans', 'esp', 'scripts', 'safety', 'p
   }
 
   .faq-disclosure__summary:hover {
+    color: var(--foreground);
+    background: color-mix(in oklch, var(--primary) 5%, transparent);
+  }
+
+  .faq-disclosure__summary:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+
+  .faq-disclosure__toggle {
+    display: grid;
+    width: 1.75rem;
+    height: 1.75rem;
+    flex: 0 0 1.75rem;
+    place-items: center;
+    color: var(--primary);
+    transition: transform 0.2s ease;
+  }
+
+  .faq-disclosure__toggle::before {
+    content: '+';
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1;
+  }
+
+  .faq-disclosure__chevron {
     color: var(--muted-foreground);
+    transition: transform 0.2s ease;
   }
 
   .faq-disclosure[open] .faq-disclosure__chevron {
     transform: rotate(180deg);
   }
 
-  .faq-disclosure__chevron {
-    transition: transform 0.2s ease;
+  .faq-disclosure[open] .faq-disclosure__toggle {
+    transform: rotate(45deg);
+  }
+
+  .faq-disclosure__panel {
+    padding-inline: 1rem;
+  }
+
+  @media (max-width: 639px) {
+    .faq-disclosure__summary { min-height: 4.75rem; padding: 1.15rem 0.35rem; }
+    .faq-disclosure__panel { padding-inline: 0.35rem; }
   }
 </style>

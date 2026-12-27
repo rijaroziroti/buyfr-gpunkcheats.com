@@ -3,7 +3,7 @@ import type { IconName } from '../components/icons/types';
 export const featureIcons: Record<string, IconName> = {
   'Combat assist / Aim assist': 'featureaimbot',
   'Player ESP': 'featureEsp',
-  'Player & court awareness': 'featureEsp',
+  'Player & map awareness': 'featureEsp',
   'Vehicle & player ESP': 'featureMapOverlay',
   'Aim Assist': 'stepCrosshair',
   'Utility Suite': 'featureUtilitySuite',

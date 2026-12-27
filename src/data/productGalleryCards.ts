@@ -1,5 +1,5 @@
 import { PRODUCT_BASE } from '../config/site';
-import { ARC_RAIDERS_RAID_IMAGE_URLS } from './arcRaidersImageUrls';
+import { marathon_RAID_IMAGE_URLS } from './marathonImageUrls';
 
 export interface ProductGalleryCard {
   id: string;
@@ -11,45 +11,45 @@ export interface ProductGalleryCard {
   href: string;
 }
 
-/** In-raid gallery cards on the ARC Raiders products hub. */
+/** In-raid gallery cards on the Marathon products hub. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'arc-raiders-player-esp',
-    title: 'Player ESP & outlines',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[0],
-    imageAlt: 'ARC Raiders raid with player boxes, skeletons and distance labels through cover',
+    id: 'marathon-player-esp',
+    title: 'See nearby players',
+    image: marathon_RAID_IMAGE_URLS[0],
+    imageAlt: 'Marathon gameplay capture for player awareness',
     tag: 'Vision',
     href: `${PRODUCT_BASE}lite/`,
     points: [
-      'See rival raiders with boxes, bones and distance even behind cover.',
-      'Read health and nametags before you swing into a fight.',
-      'Spot drones and cases like the “Drone Case” marker on your route.',
+      'Show nearby player markers and distance on screen.',
+      'Use different colors to tell teammates and opponents apart.',
+      'Turn off extra labels when the screen feels too busy.',
     ],
   },
   {
-    id: 'arc-raiders-loot-esp',
-    title: 'Loot & extract markers',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[1],
-    imageAlt: 'ARC Raiders outdoor raid with loot labels and closed extraction distances',
+    id: 'marathon-loot-esp',
+    title: 'Find loot and extraction',
+    image: marathon_RAID_IMAGE_URLS[1],
+    imageAlt: 'Marathon gameplay capture for loot and extraction routes',
     tag: 'Loot',
     href: `${PRODUCT_BASE}lite/`,
     points: [
-      'Highlight medkits, materials and containers without opening every crate.',
-      'Know how far the nearest extraction is while the timer runs down.',
-      'Filter label clutter so only the tiers you want stay on screen.',
+      'Mark useful loot so you can check fewer containers.',
+      'Keep your extraction route in view while you move.',
+      'Hide labels you do not need.',
     ],
   },
   {
-    id: 'arc-raiders-combat-aim',
-    title: 'Combat lock & soft aim',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[2],
-    imageAlt: 'ARC Raiders close-quarters fight with target box, distance and loot ESP',
+    id: 'marathon-combat-aim',
+    title: 'Simple aim settings',
+    image: marathon_RAID_IMAGE_URLS[2],
+    imageAlt: 'Marathon gameplay capture for combat and aim settings',
     tag: 'Combat',
     href: `${PRODUCT_BASE}pro/`,
     points: [
-      'Keep a readable box on the target with live distance (e.g. 12m).',
-      'Pair soft aim with skeleton ESP for hallway and bunker fights.',
-      'Still see nearby loot and players so you are not tunnel-visioned.',
+      'Keep aim settings clear and easy to adjust.',
+      'Change one setting at a time so you can tell what helped.',
+      'Use aim controls and player markers as separate tools.',
     ],
   },
 ];

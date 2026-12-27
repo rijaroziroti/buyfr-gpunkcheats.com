@@ -13,6 +13,7 @@ import {
 } from '../../data/blog';
 import { fitMetaDescription, fitMetaTitle } from '../../config/seo';
 import { getBlogPostMeta } from '../../config/blogPostMeta';
+import { REPLACEMENT_GUIDE_SLUGS } from '../../data/blog/replacementGuidePosts';
 import { getBlogCanonicalPolicy } from '../../config/blogSeoIndex';
 import {
   articleSchema,
@@ -57,7 +58,7 @@ const authorProfile = resolveBlogAuthor(post.author, post.slug);
 
 /** SERP meta from blogPostMeta when defined; on-page H1 stays post.title. */
 const editorialMeta = getBlogPostMeta(post.slug);
-const metaTitle = fitMetaTitle(editorialMeta?.title ?? post.title, '');
+const metaTitle = fitMetaTitle(editorialMeta?.title ?? post.seoTitle ?? post.title, '');
 const metaDescription = fitMetaDescription(editorialMeta?.description ?? post.desc, 150);
 
 const postPath = `/blog/${post.slug}/`;
@@ -75,10 +76,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:cheatsarcraiders\.net|www\.cheatsarcraiders\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?cheatsarcraiders\.net/, '');
+    .replace(/(https:\/\/(?:cheats-marathon\.net|www\.cheats-marathon\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?cheats-marathon\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://cheatsarcraiders.net${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://cheats-marathon.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -90,7 +91,9 @@ function slugify(text: string): string {
     .replace(/^-|-$/g, '');
 }
 const displayDate = getEffectivePublishDate(post);
-const displayReadTime = getEffectiveReadTime(post);
+const displayReadTime = REPLACEMENT_GUIDE_SLUGS.has(post.slug)
+  ? post.readTime
+  : getEffectiveReadTime(post);
 const contextNote = getBlogContextNote(post);
 const editorOutro = getBlogEditorOutro(post);
 const published = parseBlogDate(displayDate);
@@ -152,7 +155,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `ARC Raiders tactical gameplay image for ${post.title}`}
+              alt={post.imageAlt ?? `marathon tactical gameplay image for ${post.title}`}
               width={960}
               height={540}
               loading="eager"
@@ -161,7 +164,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `ARC Raiders cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at cheatsarcraiders.net.`}
+              {post.imageAlt ?? `marathon cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at cheats-marathon.net.`}
             </figcaption>
           </figure>
 
@@ -247,7 +250,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('arcRaiders')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('marathon')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>
@@ -271,5 +274,7 @@ const jsonLd = [
     items={blogFaqs}
     titleId={`blog-faq-${post.slug}`}
     class="border-t border-border bg-muted/20"
+    contentAlign="center"
+    centered
   />
 </BaseLayout>

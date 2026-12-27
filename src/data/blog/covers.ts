@@ -1,11 +1,11 @@
-import { ARC_RAIDERS_IMAGE_URLS } from '../arcRaidersImageUrls';
+import { marathon_IMAGE_URLS } from '../marathonImageUrls';
 
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use arc-raiders-raid / arc-raiders-operator assets.)
+ * (Hero carousel and article bodies use marathon-raid / marathon-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  ...ARC_RAIDERS_IMAGE_URLS.slice(0, 4),
+  ...marathon_IMAGE_URLS,
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `ARC Raiders raid image for ${title}`;
+  return `marathon raid image for ${title}`;
 }
 
 export function resolveBlogOgImage(image: string): string {

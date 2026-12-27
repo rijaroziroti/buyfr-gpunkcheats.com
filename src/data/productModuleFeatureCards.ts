@@ -25,7 +25,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
     features: [
       {
         title: 'Target Selection',
-        desc: 'Prioritize visible rival raiders and ARC units during a firefight.',
+        desc: 'Prioritize visible rival Marathon and Marathon units during a firefight.',
       },
       {
         title: 'Aim Assistance',
@@ -77,7 +77,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Enemy Activity',
-        desc: 'Stay informed about nearby raiders and third-party pushes.',
+        desc: 'Stay informed about nearby Marathon and third-party pushes.',
       },
       {
         title: 'Positioning Insights',
@@ -153,7 +153,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Alt-Tab Stability',
-        desc: 'Switch between ARC Raiders, Discord, Steam, and the loader cleanly.',
+        desc: 'Switch between marathon, Discord, Steam, and the loader cleanly.',
       },
       {
         title: 'Clean HUD Setup',

@@ -3,16 +3,14 @@
  * Keep in sync with src/config/blogSeoIndex.ts
  */
 export const BLOG_SUPPORT_CANONICAL = [
-  { slug: 'elite', canonical: '/blog/lite-vs-pro/' },
-  { slug: 'arc-raiders-patch-day-checklist', canonical: '/blog/patch-day/' },
-  { slug: 'buy-arc-raiders-combat-assist-ranked', canonical: '/blog/buy-guide/' },
-  { slug: 'undetected-arc-raiders-cheats', canonical: '/blog/are-arc-raiders-cheats-safe/' },
-  { slug: 'arc-raiders-combat-assist-silent-magic-bullet', canonical: '/blog/recoil/' },
-  { slug: 'arc-raiders-resources-aim', canonical: '/blog/recoil/' },
-  { slug: 'arc-raiders-esp-ESP', canonical: '/blog/esp/' },
-  { slug: 'arc-raiders-anti-cheat-undetected', canonical: '/blog/are-arc-raiders-cheats-safe/' },
-  { slug: 'dupe', canonical: '/blog/free/' },
-  { slug: 'roles', canonical: '/blog/bones/' },
+  { slug: 'elite', canonical: '/blog/features/' },
+  { slug: 'buy-marathon-combat-assist-ranked', canonical: '/blog/buy-guide/' },
+  { slug: 'undetected-marathon-cheats', canonical: '/blog/are-marathon-cheats-safe/' },
+  { slug: 'marathon-combat-assist-silent-magic-bullet', canonical: '/blog/recoil/' },
+  { slug: 'marathon-resources-aim', canonical: '/blog/recoil/' },
+  { slug: 'marathon-esp-ESP', canonical: '/blog/esp/' },
+  { slug: 'marathon-anti-cheat-undetected', canonical: '/blog/are-marathon-cheats-safe/' },
+  { slug: 'roles', canonical: '/blog/lite-vs-pro/' },
   { slug: 'vehicles', canonical: '/blog/map-overlay/' },
   { slug: 'cameras', canonical: '/blog/fov/' },
 ];

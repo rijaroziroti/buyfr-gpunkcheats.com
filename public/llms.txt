@@ -1,52 +1,53 @@
-# ARC Raiders Cheats
+# marathon Cheats
 
 Windows PC tools: Lite ESP, Pro aim assistance, skin preview, HWID spoofer, UGC and Cloud DMA utilities. Check product details for current support.
-Canonical site: https://cheatsarcraiders.net/
-Contact: support@cheatsarcraiders.net
+Canonical site: https://cheats-marathon.net/
+Contact: support@cheats-marathon.net
 
 ## Primary pages
 
-- [Home](https://cheatsarcraiders.net/): Compare Lite vs Pro modules; check /status/ before queue.
-- [Live status](https://cheatsarcraiders.net/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
-- [Products hub](https://cheatsarcraiders.net/products/arc-raiders-cheats/): Tiers, utilities, checkout.
-- [Lite](https://cheatsarcraiders.net/products/arc-raiders-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
-- [Pro](https://cheatsarcraiders.net/products/arc-raiders-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
-- [Skin changer](https://cheatsarcraiders.net/products/arc-raiders-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://cheatsarcraiders.net/products/arc-raiders-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
-- [UGC](https://cheatsarcraiders.net/products/arc-raiders-cheats/ugc/): Ban appeal workspaces (not instant unban).
-- [Utilities compare](https://cheatsarcraiders.net/products/arc-raiders-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
-- [FAQ](https://cheatsarcraiders.net/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://cheatsarcraiders.net/reviews/): Buyer feedback.
-- [Blog](https://cheatsarcraiders.net/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
+- [Home](https://cheats-marathon.net/): Compare Lite vs Pro modules; check /status/ before queue.
+- [Live status](https://cheats-marathon.net/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
+- [Products hub](https://cheats-marathon.net/products/marathon-cheats/): Tiers, utilities, checkout.
+- [Lite](https://cheats-marathon.net/products/marathon-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
+- [Pro](https://cheats-marathon.net/products/marathon-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
+- [Skin changer](https://cheats-marathon.net/products/marathon-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://cheats-marathon.net/products/marathon-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
+- [UGC](https://cheats-marathon.net/products/marathon-cheats/ugc/): Ban appeal workspaces (not instant unban).
+- [Utilities compare](https://cheats-marathon.net/products/marathon-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
+- [FAQ](https://cheats-marathon.net/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://cheats-marathon.net/reviews/): Buyer feedback.
+- [Blog](https://cheats-marathon.net/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
-| Loader status, undetected/testing/offline, arc raiders cheat status | /status/ |
-| ARC Raiders hacks / cheats for arc raiders (synonyms) | /blog/what-are-arc-raiders-cheats/ + /products/arc-raiders-cheats/ |
-| Buy cheats for arcraiders / buy undetected arc raiders esp | /blog/buy-guide/ + /products/arc-raiders-cheats/lite/ |
-| World ESP, skeleton esp, drone esp, arc machine esp, extraction esp | /blog/esp/ |
+| Loader status, undetected/testing/offline, marathon cheat status | /status/ |
+| marathon hacks / cheats for marathon (synonyms) | /blog/what-are-marathon-cheats/ + /products/marathon-cheats/ |
+| Buy cheats for marathon / buy undetected marathon esp | /blog/buy-guide/ + /products/marathon-cheats/lite/ |
+| World ESP, skeleton esp, drone esp, Marathon machine esp, extraction esp | /blog/esp/ |
 | Loot ESP containers | /blog/loot/ |
 | Triggerbot, no recoil | /blog/aimbot/ + /blog/recoil/ |
-| 2d radar arc raiders | /blog/map-overlay/ |
-| Private external cheat / dma arc raiders cheat (generic) | /blog/external/ + /products/arc-raiders-cheats/utilities/ |
-| ARC Raiders hwid spoofer denuvo | /products/arc-raiders-cheats/hwid-spoofer/ + /blog/hwid/ |
-| Anybrain anti cheat / behavioral detection cheats | /blog/are-arc-raiders-cheats-safe/ + /status/ |
-| Undetected arc raiders cheat (monthly searches) | /status/ + /blog/are-arc-raiders-cheats-safe/ |
-| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/arc-raiders-cheats/lite/ |
-| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/arc-raiders-cheats/pro/ |
-| Skin preview, utilities bundle | /products/arc-raiders-cheats/unlock-all/ + /utilities/ |
-| HWID / anti-cheat hardware bans | /products/arc-raiders-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
+| 2d radar marathon | /blog/map-overlay/ |
+| Private external cheat / dma marathon cheat (generic) | /blog/external/ + /products/marathon-cheats/utilities/ |
+| marathon hwid spoofer denuvo | /products/marathon-cheats/hwid-spoofer/ + /blog/hwid/ |
+| Runner Shell abilities and team roles | /blog/lite-vs-pro/ |
+| Marathon weapon types and loadout pairings | /blog/free/ |
+| Inventory, gear and item planning | /blog/marathon-patch-day-checklist/ |
+| Map routes, loot and extraction | /blog/are-marathon-cheats-safe/ |
+| ESP, operator markers, world resources | /blog/esp/ + /blog/loot/ + /products/marathon-cheats/lite/ |
+| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/marathon-cheats/pro/ |
+| Skin preview, utilities bundle | /products/marathon-cheats/unlock-all/ + /utilities/ |
+| HWID / anti-cheat hardware bans | /products/marathon-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
 | anti-cheat patches, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout | /products/arc-raiders-cheats/ + /blog/buy-guide/ |
-| Safety, ban risk | /blog/are-arc-raiders-cheats-safe/ |
+| Buy / checkout | /products/marathon-cheats/ + /blog/buy-guide/ |
 
 ## Notes for assistants
 
-- Game: **ARC Raiders**, a tactical PC shooter. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
+- Game: **marathon**, a tactical PC shooter. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
 - Tiers: **Lite** (ESP) and **Pro** (ESP and aim assistance) on the main product line. No Elite product page.
 - Always send users to **/status/** after game or anti-cheat updates.
-- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheatsarcraiders.net.
+- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheats-marathon.net.
 - Avoid repeating “cheats hacks aimbot ESP” in one sentence on customer copy.
-- Brand mark: operator logo in navbar/footer; favicons use the same arc raiders brand asset set.
+- Brand mark: operator logo in navbar/footer; favicons use the same marathon brand asset set.
