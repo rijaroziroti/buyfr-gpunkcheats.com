@@ -22,49 +22,49 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Confirm current marathon compatibility and availability with support before purchase.';
+  'Confirm current fragpunk compatibility and availability with support before purchase.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'marathon Lite',
+    name: 'fragpunk Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/marathon-cheats/lite/',
+    href: '/products/fragpunk-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'marathon Pro',
+    name: 'fragpunk Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/marathon-cheats/pro/',
+    href: '/products/fragpunk-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/marathon-cheats/unlock-all/',
+    href: '/products/fragpunk-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/marathon-cheats/hwid-spoofer/',
+    href: '/products/fragpunk-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/marathon-cheats/ugc/',
+    href: '/products/fragpunk-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/marathon-cheats/utilities/',
+    href: '/products/fragpunk-cheats/utilities/',
   },
 ];

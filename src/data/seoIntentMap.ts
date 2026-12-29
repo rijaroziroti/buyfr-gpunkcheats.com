@@ -12,30 +12,30 @@ export interface SeoIntentRow {
 
 export const SEO_INTENT_MAP: SeoIntentRow[] = [
   {
-    intent: 'Buy / transactional marathon cheats',
-    primaryPath: '/products/marathon-cheats/',
+    intent: 'Buy / transactional fragpunk cheats',
+    primaryPath: '/products/fragpunk-cheats/',
     primaryLabel: 'Products hub',
     secondary: [
-      { path: '/products/marathon-cheats/pro/', label: 'Pro aim assist' },
-      { path: '/products/marathon-cheats/lite/', label: 'Buy undetected ESP (Lite)' },
-      { path: '/blog/buy-guide/', label: 'Buy cheats for marathon' },
-      { path: '/status/', label: 'marathon cheat status' },
+      { path: '/products/fragpunk-cheats/pro/', label: 'Pro aim assist' },
+      { path: '/products/fragpunk-cheats/lite/', label: 'Buy undetected ESP (Lite)' },
+      { path: '/blog/buy-guide/', label: 'Buy cheats for fragpunk' },
+      { path: '/status/', label: 'fragpunk cheat status' },
     ],
     rule: 'Money intent → hub or tier page; always check status before checkout.',
   },
   {
-    intent: 'marathon hacks (synonym for cheats)',
-    primaryPath: '/blog/what-are-marathon-cheats/',
+    intent: 'fragpunk hacks (synonym for cheats)',
+    primaryPath: '/blog/what-are-fragpunk-cheats/',
     primaryLabel: 'Cheats & hacks explained',
     secondary: [
       { path: '/', label: 'Home' },
-      { path: '/products/marathon-cheats/', label: 'Products hub' },
+      { path: '/products/fragpunk-cheats/', label: 'Products hub' },
     ],
     rule: 'Hacks queries → education page; checkout on products hub.',
   },
   {
-    intent: 'Cheats for marathon / buy undetected ESP',
-    primaryPath: '/products/marathon-cheats/lite/',
+    intent: 'Cheats for fragpunk / buy undetected ESP',
+    primaryPath: '/products/fragpunk-cheats/lite/',
     primaryLabel: 'Lite ESP tier',
     secondary: [
       { path: '/blog/buy-guide/', label: 'Buy guide' },
@@ -46,8 +46,8 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
   },
   {
     intent: 'Safe / status / ban risk',
-    primaryPath: '/blog/are-marathon-cheats-safe/',
-    primaryLabel: 'Are marathon cheats safe?',
+    primaryPath: '/blog/are-fragpunk-cheats-safe/',
+    primaryLabel: 'Are fragpunk cheats safe?',
     secondary: [
       { path: '/status/', label: 'status page' },
       { path: '/blog/patch-day/', label: 'Patch day' },
@@ -56,19 +56,19 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
   },
   {
     intent: 'HWID / hardware ban recovery',
-    primaryPath: '/products/marathon-cheats/hwid-spoofer/',
+    primaryPath: '/products/fragpunk-cheats/hwid-spoofer/',
     primaryLabel: 'HWID Spoofer product',
     secondary: [
       { path: '/blog/hwid/', label: 'HWID setup guide' },
-      { path: '/products/marathon-cheats/utilities/', label: 'Utilities hub' },
+      { path: '/products/fragpunk-cheats/utilities/', label: 'Utilities hub' },
     ],
     rule: 'Commercial HWID queries → product; how-to → blog.',
   },
   {
     intent: 'Account / UGC recovery',
-    primaryPath: '/products/marathon-cheats/ugc/',
+    primaryPath: '/products/fragpunk-cheats/ugc/',
     primaryLabel: 'UGC product',
-    secondary: [{ path: '/products/marathon-cheats/utilities/', label: 'Utilities hub' }],
+    secondary: [{ path: '/products/fragpunk-cheats/utilities/', label: 'Utilities hub' }],
     rule: 'UGC buy intent stays on UGC.',
   },
   {
@@ -78,18 +78,18 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     secondary: [
       { path: '/blog/recoil/', label: 'No recoil tuning' },
       { path: '/blog/fov/', label: 'Aim FOV' },
-      { path: '/products/marathon-cheats/pro/', label: 'Pro tier' },
+      { path: '/products/fragpunk-cheats/pro/', label: 'Pro tier' },
     ],
     rule: 'Silent/magic bullet URL is noindex → /blog/aimbot/; deep tuning stays on aimbot guide.',
   },
   {
-    intent: 'World ESP / skeleton / drone / Marathon machine ESP',
+    intent: 'World ESP / skeleton / drone / FragPunk machine ESP',
     primaryPath: '/blog/esp/',
     primaryLabel: 'ESP & world markers guide',
     secondary: [
       { path: '/blog/loot/', label: 'Loot & extraction ESP' },
       { path: '/blog/map-overlay/', label: '2D radar' },
-      { path: '/products/marathon-cheats/lite/', label: 'Lite tier' },
+      { path: '/products/fragpunk-cheats/lite/', label: 'Lite tier' },
     ],
     rule: 'Buy-ESP support URL is noindex → /blog/esp/; setup depth stays on ESP guide.',
   },
@@ -99,7 +99,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryLabel: 'Loot ESP guide',
     secondary: [
       { path: '/blog/esp/', label: 'Player & world ESP' },
-      { path: '/products/marathon-cheats/lite/', label: 'Lite tier' },
+      { path: '/products/fragpunk-cheats/lite/', label: 'Lite tier' },
     ],
     rule: 'Container loot intent → loot guide; players → esp guide.',
   },
@@ -111,32 +111,32 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     rule: 'No recoil phrases → recoil guide; confirm module names on Pro listing.',
   },
   {
-    intent: 'Private external cheat / DMA marathon',
+    intent: 'Private external cheat / DMA fragpunk',
     primaryPath: '/blog/external/',
     primaryLabel: 'External loader guide',
     secondary: [
-      { path: '/products/marathon-cheats/utilities/', label: 'DMA utilities' },
+      { path: '/products/fragpunk-cheats/utilities/', label: 'DMA utilities' },
       { path: '/blog/features/', label: 'Feature checklist' },
     ],
     rule: 'Generic DMA education only—no third-party brand landing pages.',
   },
   {
     intent: 'Map routes / loot priority / extraction planning',
-    primaryPath: '/blog/are-marathon-cheats-safe/',
+    primaryPath: '/blog/are-fragpunk-cheats-safe/',
     primaryLabel: 'Map Guide: Loot and Extraction',
     secondary: [
-      { path: '/blog/marathon-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
+      { path: '/blog/fragpunk-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
       { path: '/blog/map-overlay/', label: 'Map and radar guide' },
     ],
     rule: 'Use the map guide for route planning, loot priorities, and extraction decisions.',
   },
   {
     intent: 'Runner Shell abilities / team roles',
-    primaryPath: '/blog/lite-vs-pro/',
+    primaryPath: '/blog/runner-roles/',
     primaryLabel: 'Runner Guide: Abilities and Roles',
     secondary: [
-      { path: '/products/marathon-cheats/', label: 'Products hub' },
-      { path: '/blog/marathon-cheats-missions-squad/', label: 'Squad run planning' },
+      { path: '/products/fragpunk-cheats/', label: 'Products hub' },
+      { path: '/blog/fragpunk-cheats-missions-squad/', label: 'Squad run planning' },
     ],
     rule: 'Explain Shell abilities and crew jobs before suggesting a setup.',
   },
@@ -146,7 +146,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryLabel: 'status page',
     secondary: [
       { path: '/blog/patch-day/', label: 'Patch-day checklist' },
-      { path: '/blog/marathon-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
+      { path: '/blog/fragpunk-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
     ],
     rule: 'Use the status page for availability and the inventory guide for loadout planning.',
   },
@@ -156,16 +156,16 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryLabel: '2D radar guide',
     secondary: [
       { path: '/blog/esp/', label: 'Player ESP' },
-      { path: '/products/marathon-cheats/lite/', label: 'Lite tier' },
+      { path: '/products/fragpunk-cheats/lite/', label: 'Lite tier' },
     ],
     rule: 'Map overlay intent stays on map-overlay guide.',
   },
   {
     intent: 'Buy Pro aim assist / ranked raids',
-    primaryPath: '/blog/buy-marathon-combat-assist-ranked/',
+    primaryPath: '/blog/buy-fragpunk-combat-assist-ranked/',
     primaryLabel: 'Buy Pro aim assist guide',
     secondary: [
-      { path: '/blog/marathon-combat-assist-esp-explained/', label: 'Aim assist & ESP tuning' },
+      { path: '/blog/fragpunk-combat-assist-esp-explained/', label: 'Aim assist & ESP tuning' },
       { path: '/blog/loot/', label: 'Product guide' },
     ],
     rule: 'High-intent buyers → Official server checkout guide; tune on combat assist article.',
@@ -175,7 +175,7 @@ export const SEO_INTENT_MAP: SeoIntentRow[] = [
     primaryPath: '/blog/free/',
     primaryLabel: 'Weapons Guide: Types and Uses',
     secondary: [
-      { path: '/blog/marathon-patch-day-checklist/', label: 'Inventory and gear guide' },
+      { path: '/blog/fragpunk-patch-day-checklist/', label: 'Inventory and gear guide' },
       { path: '/blog/loot/', label: 'Feature guide' },
     ],
     rule: 'Explain weapon roles and practical loadout pairings in plain language.',

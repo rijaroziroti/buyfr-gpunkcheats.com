@@ -10,8 +10,8 @@ type ReplacementGuide = {
 };
 
 const replacementGuides: Record<string, ReplacementGuide> = {
-  'lite-vs-pro': {
-    title: 'Marathon Runner Guide: Abilities and Roles',
+  'runner-roles': {
+    title: 'FragPunk Runner Guide: Abilities and Roles',
     description:
       'A clear guide to Runner Shell abilities, team roles, and choosing a setup that suits the way you play.',
     readTime: '8 min read',
@@ -39,10 +39,36 @@ const replacementGuides: Record<string, ReplacementGuide> = {
       { q: 'What should a new crew agree on first?', a: 'Choose a first route, decide who watches the flank, and agree on a clear reason to disengage.' },
     ],
   },
+  elite: {
+    title: 'FragPunk Fight Timing: Push, Hold, or Reset',
+    description: 'Use cover, callouts, and timing to make better choices when a FragPunk fight starts to turn.',
+    readTime: '6 min read',
+    body: [
+      { type: 'p', text: 'A good fight is not always the one you start. In FragPunk, your team can win space by holding a useful angle, moving together, or backing away before another group arrives. Before you commit, ask where your teammates are, how much cover you have, and what you will do if the first shot does not land. A short plan gives everyone a better chance to react.' },
+      { type: 'h2', text: 'Pick a position before you peek' },
+      { type: 'p', text: 'Before looking around a corner, choose where you can move if an opponent is already there. Stand near cover, keep an escape path open, and avoid exposing yourself to two angles at once. If you are holding a doorway, tell your team what you can see and what you cannot. A teammate may need to watch the other side.' },
+      { type: 'p', text: 'Do not stay in the same exposed spot after firing. Opponents can use the sound and direction of a shot to guess where you are. Move to another piece of cover, reload when there is room, and check whether your team is ready before taking another peek.' },
+      { type: 'h2', text: 'Push when your team can follow' },
+      { type: 'p', text: 'A push works best when teammates know it is coming. Use a short callout, wait for the group to get into position, then move toward one clear target or piece of cover. If one player rushes in while the rest are still crossing open ground, the first player may be left alone.' },
+      { type: 'ul', items: ['Name the route before moving.', 'Say when you are ready to go.', 'Focus on the same nearby target.', 'Stop if teammates cannot follow safely.'] },
+      { type: 'h2', text: 'Use abilities with a clear purpose' },
+      { type: 'p', text: 'An ability is easier to use well when you know what it should help your team do. It might help you cross a gap, check a room, hold a position, or leave a fight. Tell your team when you are using it so they can move at the right time. Afterward, watch for changes in sound, visibility, and enemy movement.' },
+      { type: 'h2', text: 'Know when to hold' },
+      { type: 'p', text: 'You do not have to chase every opponent you see. If your team already has a safe position or an objective to protect, holding may be the better call. Watch the route your opponents would need to take and keep enough room to move if they push. If the angle stops being useful, say so and shift together.' },
+      { type: 'h2', text: 'Reset after a rough start' },
+      { type: 'p', text: 'When a fight goes badly, take a moment to regroup. Check who has cover, whether anyone needs help, and which route is still open. A clean retreat can preserve your team for the next fight. Avoid re-entering one by one just because an opponent was briefly visible.' },
+      { type: 'h2', text: 'Review one choice after the match' },
+      { type: 'p', text: 'After a round, pick one moment to review: a peek, a push, or a retreat. Ask whether the team had enough information and whether everyone knew the plan. Change one habit for the next match and keep the rest familiar. Small, repeatable changes are easier to learn than rebuilding your whole approach after one loss.' },
+    ],
+    faqs: [
+      { q: 'Should I push as soon as I see an opponent?', a: 'Only if your team can follow and you have a clear route to cover. Otherwise, call the position and regroup first.' },
+      { q: 'When should our team reset?', a: 'Reset when you lose cover, split up, or no longer have a safe route to the fight.' },
+    ],
+  },
   free: {
-    title: 'Marathon Weapons Guide: Types and Uses',
+    title: 'FragPunk Weapons Guide: Types and Uses',
     description:
-      'Understand the main weapon roles in Marathon, then choose a pair that covers different ranges and situations.',
+      'Understand the main weapon roles in FragPunk, then choose a pair that covers different ranges and situations.',
     readTime: '9 min read',
     body: [
       { type: 'p', text: 'The best weapon is the one you can use well in the space where the fight happens. A weapon that feels strong at long range may be awkward in a small room. A fast close-range option may leave you short of reach when a crew holds an open lane. Instead of searching for one perfect pick, build a pair that covers two different jobs and learn when to switch.' },
@@ -72,10 +98,10 @@ const replacementGuides: Record<string, ReplacementGuide> = {
       { q: 'Should I copy a weapon build from a clip?', a: 'Use it as a starting point only. Test the weapon with your own movement, route, and ammunition before carrying it on a valuable run.' },
     ],
   },
-  'marathon-patch-day-checklist': {
-    title: 'Marathon Inventory Guide: Gear and Items',
+  'fragpunk-patch-day-checklist': {
+    title: 'FragPunk Inventory Guide: Gear and Items',
     description:
-      'A practical guide to planning a Marathon loadout, carrying useful gear, and protecting items you want to bring back.',
+      'A practical guide to planning a FragPunk loadout, carrying useful gear, and protecting items you want to bring back.',
     readTime: '7 min read',
     body: [
       { type: 'p', text: 'Your inventory is a plan for the run ahead. Each item takes space and has a cost if you fail to extract, so take gear that supports the route and objective you chose. A packed inventory is not automatically a prepared one. Before deployment, make sure you can explain what each item is for and what you will leave behind if you find something more useful.' },
@@ -101,10 +127,10 @@ const replacementGuides: Record<string, ReplacementGuide> = {
       { q: 'What should I do when my inventory is full?', a: 'Compare each item’s use and value with your objective, then replace the least useful item before moving on.' },
     ],
   },
-  'are-marathon-cheats-safe': {
-    title: 'Marathon Map Guide: Loot and Extraction',
+  'are-fragpunk-cheats-safe': {
+    title: 'FragPunk Map Guide: Loot and Extraction',
     description:
-      'Plan a route through Marathon points of interest, choose loot with a purpose, and leave enough time to extract.',
+      'Plan a route through FragPunk points of interest, choose loot with a purpose, and leave enough time to extract.',
     readTime: '6 min read',
     body: [
       { type: 'p', text: 'A good route gives your crew a reason to move and a way to leave. Before deployment, decide whether the run is for a contract, materials, or a fight. Check the map for useful points of interest, then choose a route that does not force you to cross every busy area. Keep a second path in mind in case another crew reaches the same location first.' },
@@ -142,7 +168,7 @@ export function replacementGuideFor(post: BlogPostFull): BlogPostFull | null {
     seoTitle: guide.title,
     desc: guide.description,
     image: resolveBlogGuideCover(post.slug, post.image),
-    imageAlt: `Marathon gameplay image for ${guide.title}`,
+    imageAlt: `FragPunk gameplay image for ${guide.title}`,
     readTime: guide.readTime,
     body: guide.body,
     faqs: guide.faqs,

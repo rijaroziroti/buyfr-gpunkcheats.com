@@ -3,9 +3,9 @@ export interface CheckoutFeatureRow {
   description: string;
 }
 
-export const marathonCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
+export const fragpunkCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
-    title: 'marathon aim assist',
+    title: 'fragpunk aim assist',
     description:
       'Review soft aim, smoothing, FOV and target-selection options for PC. Confirm the current module list and compatibility before checkout.',
   },
@@ -17,7 +17,7 @@ export const marathonCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
     title: 'Map and awareness options',
     description:
-      'Review map, radar and awareness settings for marathon matches. Check the current product page for supported objects and filters.',
+      'Review map, radar and awareness settings for fragpunk matches. Check the current product page for supported objects and filters.',
   },
   {
     title: 'Map overlay & radar',
@@ -37,12 +37,12 @@ export const marathonCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
     title: 'status page + Discord support',
     description:
-      'Check the marathon status page after updates and use the support channel for setup or order questions.',
+      'Check the fragpunk status page after updates and use the support channel for setup or order questions.',
   },
 ];
 
-export const marathonCheckoutDeliverySteps = [
-  'Confirm current loader status on the marathon status page.',
+export const fragpunkCheckoutDeliverySteps = [
+  'Confirm current loader status on the fragpunk status page.',
   'Check the selected product requirements and status before use.',
   'Review the partner checkout for the current price, license period, delivery time and refund terms.',
 ];

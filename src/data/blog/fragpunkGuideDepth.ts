@@ -1,4 +1,4 @@
-/** Extra on-page depth for short marathon guides (raid/extraction vocabulary). */
+/** Extra on-page depth for short fragpunk guides (raid/extraction vocabulary). */
 export const raid_GUIDE_DEPTH: Record<string, string[]> = {
   'map-overlay': [
     `Pair radar with extract timing|When the flare starts, you need heading and nearest contact, not every distant blip. Drop radar range for the final thirty seconds and rely on teammate callouts you already trust. After the raid, note whether you died to an angle the radar showed too late—if so, raise range slightly on that map only.`,
@@ -13,7 +13,7 @@ export const raid_GUIDE_DEPTH: Record<string, string[]> = {
     `Document rollback values|Screenshot FOV and sensitivity when a raid feels crisp. Patch-day debugging should take minutes, not a full re-tune.`,
   ],
   recoil: [
-    `Magazine discipline|In trios, the third burst often triggers return fire. Practice two-tap habits on Marathon before enabling any recoil assistance so you know what the gun does naked.`,
+    `Magazine discipline|In trios, the third burst often triggers return fire. Practice two-tap habits on FragPunk before enabling any recoil assistance so you know what the gun does naked.`,
     `Patch-day dry fire|Empty a mag at a wall after updates. If vertical climb changed, adjust sensitivity before re-enabling Pro combat options.`,
   ],
   roles: [
@@ -29,50 +29,50 @@ export const raid_GUIDE_DEPTH: Record<string, string[]> = {
     `Virus scan first|Quarantine unknown archives before your main Steam account touches them.`,
   ],
   steam: [
-    `Launch without mods first|After GPU driver updates, open marathon vanilla, then attach the loader. Isolates install issues from compatibility issues.`,
+    `Launch without mods first|After GPU driver updates, open fragpunk vanilla, then attach the loader. Isolates install issues from compatibility issues.`,
     `Steam build notes|Copy build IDs into support tickets when launch fails—faster than guessing which anti-cheat message matters.`,
   ],
   settings: [
     `Brightness for dark bunkers|Crush blacks hide silhouettes even with ESP. Slight gamma lift often beats higher marker opacity.`,
     `Per-map profiles|Snow maps and industrial interiors need different post-processing. Save two graphics profiles if you alternate biomes daily.`,
   ],
-  'marathon-combat-assist-silent-magic-bullet': [
-    `Behavior beats labels|Embark discusses behavioral and kernel layers together. A silent-aim title on a forum does not override that stack.`,
+  'fragpunk-combat-assist-silent-magic-bullet': [
+    `Behavior beats labels|FragPunk team discusses behavioral and kernel layers together. A silent-aim title on a forum does not override that stack.`,
     `Clip ethics for your own tests|Record your misses when evaluating a module—honest samples beat hype uploads.`,
   ],
-  'marathon-resources-aim': [
+  'fragpunk-resources-aim': [
     `Hotkey economy|Bind loot ESP toggle and aim activation on keys you can hit without looking. Muscle memory matters during extract alarms.`,
-    `Ammo before crates|Clear nearby Marathon before loot ESP tempts you into open ground. Containers are not worth a team wipe.`,
+    `Ammo before crates|Clear nearby FragPunk before loot ESP tempts you into open ground. Containers are not worth a team wipe.`,
   ],
-  'marathon-esp-ESP': [
-    `Checkout hygiene|Pay on cheats-marathon.net and save the confirmation email. Support routes faster with order IDs tied to portal access.`,
+  'fragpunk-esp-ESP': [
+    `Checkout hygiene|Pay on buyfragpunkcheats.com and save the confirmation email. Support routes faster with order IDs tied to portal access.`,
     `Lite limits|World ESP categories may differ between Lite seasons—read the live module table, not a creator’s month-old video.`,
   ],
-  'marathon-movement-macros': [
+  'fragpunk-movement-macros': [
     `Patch-week discipline|Disable macros and experimental binds when status flips to Updating. Behavioral models tighten early in patch cycles.`,
     `Legit routes win extractions|Knowing vault timing beats a script when stamina and weight matter on the final climb.`,
   ],
-  'marathon-patch-day-checklist': [
+  'fragpunk-patch-day-checklist': [
     `Three-line log|Game launches yes/no, status Online yes/no, first raid without errors yes/no. If any line fails, stop before ranked-style trios.`,
     `Discord noise filter|Community panic is louder than status pages. Trust your own loader panel first.`,
   ],
-  'marathon-anti-cheat-undetected': [
-    `Read Embark blogs|Official anti-cheat posts explain what changed even when sellers stay quiet. Combine with your status page.`,
+  'fragpunk-anti-cheat-undetected': [
+    `Read FragPunk team blogs|Official anti-cheat posts explain what changed even when sellers stay quiet. Combine with your status page.`,
     `Reports still count|Players can flag suspicious extractions regardless of kernel status. Play for sustainable raids, not theater.`,
   ],
-  'marathon-combat-assist-esp-explained': [
+  'fragpunk-combat-assist-esp-explained': [
     `Write the problem first|“I lose duels in bunker X” beats “need best cheat.” Match modules to named problems before paying.`,
     `Smoothing over snap|Humanized curves reduce report volume compared with instant snaps on Pro profiles.`,
   ],
-  'marathon-accounts': [
+  'fragpunk-accounts': [
     `Hardware vs account workflow|Screenshot the ban dialog. HWID workflows use spoofer guides; account workflows use appeals—mixing them wastes money.`,
-    `Fresh Windows user|Some spoofer docs recommend a new OS user before a new Embark account. Follow product order literally.`,
+    `Fresh Windows user|Some spoofer docs recommend a new OS user before a new FragPunk team account. Follow product order literally.`,
   ],
-  'what-are-marathon-cheats': [
+  'what-are-fragpunk-cheats': [
     `Synonyms|Cheats, hacks and loaders mean the same storefront intent here—ESP and combat tools on PC, not console scripts.`,
     `Utilities split|DMA and spoofer sit outside Lite/Pro. Read utilities compare before assuming one checkout covers all.`,
   ],
-  'undetected-marathon-cheats': [
+  'undetected-fragpunk-cheats': [
     `December searches|Month-specific queries still need the live status page—labels rotate faster than blog publish dates.`,
     `Offline means offline|Do not inject because a creator claims “works offline.” Wait for Online or play vanilla.`,
   ],
@@ -94,7 +94,7 @@ export const raid_GUIDE_DEPTH: Record<string, string[]> = {
   ],
   esp: [
     `Distance caps|Max distance feels powerful in menus and useless in clutter. Cap around your weapon’s effective range first.`,
-    `Drone filters|Marathon machines and player Marathon deserve separate colors—mixing them causes mis-peeked angles.`,
+    `Drone filters|FragPunk machines and player FragPunk deserve separate colors—mixing them causes mis-peeked angles.`,
   ],
   fov: [
     `Night raids|Lower FOV sometimes helps recoil on DMR lines; raise FOV when shotgun bunkers demand peripheral reads.`,

@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase marathon shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase fragpunk shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('marathon-raid-5')),
-  vehicleEsp: fromMedia(blogMediaById('marathon-raid-4')),
-  combatOverlay: fromMedia(blogMediaById('marathon-raid-2')),
-  aimbotFov: fromMedia(blogMediaById('marathon-raid-6')),
-  airEsp: fromMedia(blogMediaById('marathon-raid-1')),
-  groundEsp: fromMedia(blogMediaById('marathon-raid-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('marathon-raid-7')),
-  hackResults: fromMedia(blogMediaById('marathon-raid-2')),
-  menuVisuals: fromMedia(blogMediaById('marathon-raid-3')),
-  menuWorld: fromMedia(blogMediaById('marathon-raid-5')),
-  menuAimbot: fromMedia(blogMediaById('marathon-raid-6')),
-  menuMisc: fromMedia(blogMediaById('marathon-raid-1')),
+  espMapOverlay: fromMedia(blogMediaById('fragpunk-raid-5')),
+  vehicleEsp: fromMedia(blogMediaById('fragpunk-raid-4')),
+  combatOverlay: fromMedia(blogMediaById('fragpunk-raid-2')),
+  aimbotFov: fromMedia(blogMediaById('fragpunk-raid-6')),
+  airEsp: fromMedia(blogMediaById('fragpunk-raid-1')),
+  groundEsp: fromMedia(blogMediaById('fragpunk-raid-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('fragpunk-raid-7')),
+  hackResults: fromMedia(blogMediaById('fragpunk-raid-2')),
+  menuVisuals: fromMedia(blogMediaById('fragpunk-raid-3')),
+  menuWorld: fromMedia(blogMediaById('fragpunk-raid-5')),
+  menuAimbot: fromMedia(blogMediaById('fragpunk-raid-6')),
+  menuMisc: fromMedia(blogMediaById('fragpunk-raid-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

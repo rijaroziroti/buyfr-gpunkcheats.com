@@ -20,7 +20,7 @@ jobs:
       - name: Build (IndexNow when INDEXNOW_KEY secret is set)
         env:
           INDEXNOW_KEY: ${{ vars.PRODUCTION_DOMAIN_READY == 'true' && secrets.INDEXNOW_KEY || '' }}
-          INDEXNOW_HOST: cheats-marathon.net
+          INDEXNOW_HOST: buyfragpunkcheats.com
         run: npm run build
       - name: Deploy Worker
         env:
@@ -55,7 +55,7 @@ jobs:
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
         run: |
           if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            node scripts/audit-post-deploy.mjs https://cheats-marathon.net
+            node scripts/audit-post-deploy.mjs https://buyfragpunkcheats.com
           else
             echo "Skipping live audits because Cloudflare deployment credentials are not configured."
           fi

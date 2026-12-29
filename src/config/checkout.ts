@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  marathon: 'marathon',
+  fragpunk: 'fragpunk',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,32 +23,32 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'marathon';
+  return 'fragpunk';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'marathon'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'fragpunk'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'marathon'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'fragpunk'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'marathon'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'fragpunk'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'marathon'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'fragpunk'): string {
   return CHECKOUT[product];
 }
 
-/** default marathon tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('marathon');
+/** default fragpunk tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('fragpunk');
 
 /** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
@@ -56,7 +56,7 @@ export function checkoutForSlug(_slug: string): string {
   if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
   if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
   if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
-  return checkoutPath('marathon');
+  return checkoutPath('fragpunk');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -67,7 +67,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'marathon') return checkoutPath('marathon');
+    if (slug === 'fragpunk') return checkoutPath('fragpunk');
   }
 
   if (!href.startsWith('http')) {
@@ -93,13 +93,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('marathon-novaxware') ||
-    href.includes('%2Fproducts%2Fmarathon-novaxware') ||
-    href.includes('marathon-cheats') ||
-    href.includes('%2Fproducts%2Fmarathon') ||
-    href.includes('/products/marathon')
+    href.includes('fragpunk-novaxware') ||
+    href.includes('%2Fproducts%2Ffragpunk-novaxware') ||
+    href.includes('fragpunk-cheats') ||
+    href.includes('%2Fproducts%2Ffragpunk') ||
+    href.includes('/products/fragpunk')
   ) {
-    return checkoutPath('marathon');
+    return checkoutPath('fragpunk');
   }
 
   return href;

@@ -1,4 +1,4 @@
-/* marathon product hub — edge modules */
+/* fragpunk product hub — edge modules */
 .product-edge {
   --edge-line-light: #d8b4fe;
   --edge-line-dim: color-mix(in oklch, #d8b4fe 32%, transparent);
@@ -1259,7 +1259,7 @@
   top: 6%;
   text-align: center;
 }
-.pfc-viz__fov-Marathon {
+.pfc-viz__fov-FragPunk {
   display: block;
   width: 1.85rem;
   height: 1.85rem;

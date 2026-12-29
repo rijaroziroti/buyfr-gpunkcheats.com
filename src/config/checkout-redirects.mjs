@@ -1,12 +1,12 @@
 /** Checkout destinations keyed by internal product id (affiliate go links). */
-const marathonCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fmarathon&sf=zadeyo';
-const ugcCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo';
-const cloudDmaCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
-const skinChangerCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
-const hwidSpooferCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
+const fragpunkCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Ffragpunk-novaxware&sf=zadeyo';
+const ugcCheckout = fragpunkCheckout;
+const cloudDmaCheckout = fragpunkCheckout;
+const skinChangerCheckout = fragpunkCheckout;
+const hwidSpooferCheckout = fragpunkCheckout;
 
 export const CHECKOUT_URLS = {
-  marathon: marathonCheckout,
+  fragpunk: fragpunkCheckout,
   cloudDma: cloudDmaCheckout,
   skinChanger: skinChangerCheckout,
   hwidSpoofer: hwidSpooferCheckout,
@@ -15,8 +15,8 @@ export const CHECKOUT_URLS = {
 
 /** Checkout paths → external product URLs (Node serve, CF _redirects, Astro middleware). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/marathon', CHECKOUT_URLS.marathon],
-  ['/go/marathon/', CHECKOUT_URLS.marathon],
+  ['/go/fragpunk', CHECKOUT_URLS.fragpunk],
+  ['/go/fragpunk/', CHECKOUT_URLS.fragpunk],
   ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
   ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
   ['/go/skin-changer', CHECKOUT_URLS.skinChanger],

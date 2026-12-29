@@ -18,27 +18,27 @@ const defaultLinks: LinkItem[] = [
   { href: '/status/', label: 'status page before checkout' },
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
   { href: '/blog/buy-guide/', label: 'Cheat subscription worth it?' },
-  { href: '/blog/lite-vs-pro/', label: 'Runner Guide: Abilities and Roles' },
+  { href: '/blog/runner-roles/', label: 'Runner Guide: Abilities and Roles' },
   { href: '/blog/free/', label: 'Weapons Guide: Types and Uses' },
-  { href: '/blog/marathon-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
-  { href: '/blog/are-marathon-cheats-safe/', label: 'Map Guide: Loot and Extraction' },
-  { href: '/blog/patch-day/', label: 'marathon patch-day checklist' },
+  { href: '/blog/fragpunk-patch-day-checklist/', label: 'Inventory Guide: Gear and Items' },
+  { href: '/blog/are-fragpunk-cheats-safe/', label: 'Map Guide: Loot and Extraction' },
+  { href: '/blog/patch-day/', label: 'fragpunk patch-day checklist' },
   { href: '/blog/external/', label: 'External loader & cloud DMA' },
   { href: '/blog/map-overlay/', label: 'Map awareness and floor spacing' },
   { href: '/blog/recoil/', label: 'aim timing practice guide' },
-  { href: '/products/marathon-cheats/pro/', label: 'Open Pro shooting tier' },
-  { href: '/products/marathon-cheats/unlock-all/', label: 'marathon skin changer product page' },
-  { href: '/products/marathon-cheats/utilities/', label: 'HWID UGC unlock utility table' },
+  { href: '/products/fragpunk-cheats/pro/', label: 'Open Pro shooting tier' },
+  { href: '/products/fragpunk-cheats/unlock-all/', label: 'fragpunk skin changer product page' },
+  { href: '/products/fragpunk-cheats/utilities/', label: 'HWID UGC unlock utility table' },
   { href: ROUTES.blog, label: 'Read checkout and tier guides' },
   { href: ROUTES.faq, label: 'Open buying FAQ answers' },
   { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the marathon Cheats store' },
+  { href: '/about/', label: 'About the fragpunk Cheats store' },
   { href: '/support/', label: 'Open Discord support tickets' },
   { href: '/privacy/', label: 'Read the privacy policy' },
 ];
 
-const { title = 'Shop marathon cheats & guides', links = defaultLinks } = Astro.props;
-const checkout = checkoutPath('marathon');
+const { title = 'Shop fragpunk cheats & guides', links = defaultLinks } = Astro.props;
+const checkout = checkoutPath('fragpunk');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

@@ -3,103 +3,103 @@ import type { Review } from './reviews';
 /** Plain-language review copy. Review IDs, ratings, dates, and names stay unchanged. */
 export const reviewCopy: Record<string, Pick<Review, 'title' | 'body'>> = {
   'ZDY-2847193': {
-    title: 'I can spot pushes sooner',
-    body: 'I waited until the status page said Online before buying. Player ESP helps me spot nearby activity during objective runs. I keep soft aim low. Support showed me how to lower smoothing.',
+    title: 'The markers help me read a push',
+    body: 'I checked the status page before I ordered. The player markers are useful around objectives, and I keep soft aim low. Support helped me turn the smoothing down.',
   },
   'CHK-8F3K2M': {
-    title: 'My stream test looked clean',
-    body: 'I stream sometimes, so I recorded a private clip first. The recording did not show the ESP overlay. That test helped more than the settings preview.',
+    title: 'I tested it before going live',
+    body: 'I recorded a private clip to check the overlay. It did not show up in the recording, which was more helpful than relying on the preview.',
   },
   'ORD-7738214': {
-    title: 'Squad nights are easier to plan',
-    body: 'We usually play trios and focus on objectives. Saved settings mean we do not have to set everything up each night. The portal had a new build after a midweek patch, so I renewed.',
+    title: 'Handy for our regular squad nights',
+    body: 'We usually play trios and work on objectives. Having my settings saved saves setup time. There was a new build after a midweek patch, so I renewed.',
   },
   'ZDY-2790156': {
-    title: 'Support helped with my HWID issue',
-    body: 'New accounts kept failing on this PC. I followed the guide while support checked in on Discord. It took some time, but we got it working.',
+    title: 'Got help with the setup',
+    body: 'New accounts kept failing on this PC. I followed the guide and support checked in on Discord. It took a while, but I got it working.',
   },
-  'marathon-K8M4-0815': {
-    title: 'I use the map overlay most',
-    body: 'I do not use an aggressive setup. The map overlay helps me track movement around objectives. I turned off extra ESP so the screen stayed clear. I would like a few more simple presets.',
+  'fragpunk-K8M4-0815': {
+    title: 'Mostly here for the map overlay',
+    body: 'I keep things pretty basic. The map overlay helps me follow movement near objectives, and I turned off extra ESP to keep the screen clear. A few more simple presets would be nice.',
   },
   'ZDY-2764482': {
-    title: 'Skin previews worked for my clips',
-    body: 'I wanted to preview skins for recordings. The page explained that previews are local and do not change my real inventory. Checkout was quick, and I tested it the same day.',
+    title: 'Just what I needed for clips',
+    body: 'I wanted to preview skins while recording. The page was clear that it only changes what I see, not my inventory. Checkout was quick and I tried it that day.',
   },
   '#204-881932': {
-    title: 'My appeal files are organized',
-    body: 'My screenshots and emails were in different folders. The UGC tool helped me keep them together. It did not promise an unban, which I appreciated.',
+    title: 'At least my appeal files are together now',
+    body: 'I had screenshots and emails scattered across folders. The UGC tool helped me put them in one place. It did not promise an unban, and I appreciated the straight answer.',
   },
   'ZDY-2705521': {
-    title: 'I check status before I play',
-    body: 'I used to launch right after a patch and wonder what had broken. Now I check the status page first. My saved profile was still there when the new build was ready.',
+    title: 'Checking status first saves me guessing',
+    body: 'I used to launch after a patch and wonder what was wrong. Now I check the status page first. My saved profile was still there when the new build was ready.',
   },
   'ZDY-2678840': {
-    title: 'Easier than the free tools I tried',
-    body: 'The free tools I tried before were messy. These default settings feel calmer. Support answered my loader question that evening.',
+    title: 'Less hassle than the free tools',
+    body: 'The free tools I tried were messy. These defaults feel more manageable, and support got back to me about the loader that evening.',
   },
-  'marathon-2P9N-0711': {
-    title: 'I missed a status note at first',
-    body: 'I skipped a note on the status page and got stuck during setup. Someone on Discord pointed it out. It works now, but the first day took longer than I expected.',
+  'fragpunk-2P9N-0711': {
+    title: 'My first setup took longer than planned',
+    body: 'I missed a note on the status page and got stuck. Someone on Discord pointed it out. It works now, though that first day was slower than I expected.',
   },
   'ZDY-2623389': {
-    title: 'ESP was easy; aim took practice',
-    body: 'Seeing players sooner helped right away. Soft aim took an evening to tune for the way I move. Nothing was broken, but the guide could explain what to try first.',
+    title: 'ESP made sense; aim needed some tuning',
+    body: 'The player markers helped straight away. It took me an evening to tune soft aim for how I move. Nothing was broken, though the guide could say what to try first.',
   },
   'ZDY-2597744': {
-    title: 'Read the HWID steps in order',
-    body: 'I skimmed the guide and had to go back through it. Support was patient. A short checklist at the top would help when you are stressed.',
+    title: 'Don’t skim the steps like I did',
+    body: 'I rushed through the guide, then had to start over. Support was patient with me. A short checklist at the top would help when you are stressed.',
   },
   'ZDY-2910082': {
-    title: 'Our team callouts are clearer',
-    body: 'We play public objectives most nights. Player markers and distance labels make callouts easier. I keep aim assist low and renewed my access.',
+    title: 'Callouts are a little easier now',
+    body: 'We play public objectives most nights. The player markers and distances make it easier to call things out. I keep aim assist low and renewed.',
   },
   'ZDY-2884455': {
-    title: 'The status page helped me time my order',
-    body: 'I used to buy during downtime and wait. Now I check the status page first. The portal had the update I needed that day.',
+    title: 'I check the status page before ordering',
+    body: 'I used to order during downtime and then wait. Checking the status page first has been better. The portal had the update I needed that day.',
   },
   'ZDY-2859920': {
-    title: 'My private stream test passed',
-    body: 'Before going live, I recorded a short raid in OBS. The viewers would not have seen the ESP overlay. That gave me peace of mind.',
+    title: 'The OBS test put me at ease',
+    body: 'I recorded a short raid in OBS before going live. The ESP overlay did not appear in the clip, so I felt better about the setup.',
   },
   'ZDY-2831147': {
-    title: 'Simple settings and a quick reply',
-    body: 'I kept my settings simple. Support answered my setup question in under an hour. My clan thought I had just improved.',
+    title: 'Quick answer, easy settings',
+    body: 'I kept the settings simple and got a reply to my setup question in under an hour. My clan thought I had just gotten better.',
   },
   'ZDY-2806603': {
-    title: 'Setup was shorter than I expected',
-    body: 'I paid, opened the portal, tested in a solo match, and saved my profile. The ESP filters were easy to set up once I kept them simple.',
+    title: 'Setup was pretty painless',
+    body: 'I paid, opened the portal, tried it in a solo match, then saved my profile. The ESP filters were easy once I stopped adding options I did not need.',
   },
   'ZDY-2782058': {
-    title: 'Support helped me finish the HWID steps',
-    body: 'I had trouble with three accounts on this PC. Support stayed with me while I followed the guide, restarted, and checked the setup.',
+    title: 'Support stayed with me through setup',
+    body: 'Three accounts had given me trouble on this PC. Support stayed in touch while I followed the guide, restarted, and checked everything.',
   },
   'ZDY-2755512': {
-    title: 'My appeal paperwork is in order',
-    body: 'I am still waiting on the platform. UGC helped me sort my emails and screenshots. It made no big promises, but my files are organized now.',
+    title: 'Still waiting, but my files are sorted',
+    body: 'I am still waiting to hear from the platform. UGC helped me sort my emails and screenshots. No big promises, just a more organized folder.',
   },
   'ZDY-2729984': {
-    title: 'I use the skin preview for clips',
-    body: 'I use the preview for clips. Other players still see the skins in my real inventory. Checkout matched what the page said.',
+    title: 'Good enough for my clips',
+    body: 'I use the skin preview when I make clips. Other players still see what is in my real inventory. It worked the way the page described.',
   },
   'ZDY-2704411': {
-    title: 'Turning off extra markers helped',
-    body: 'The screen felt busy on my first night. I turned off half the ESP markers, and it was easier to read. The portal also had an update during patch week.',
+    title: 'Fewer markers made a big difference',
+    body: 'The screen was busy on my first night, so I switched off about half the ESP markers. Much easier to read after that. The portal had an update during patch week too.',
   },
   'ZDY-2678833': {
-    title: 'The default aim feels steady',
-    body: 'I had tried a free tool that moved too sharply. These settings feel calmer. A tip from Discord helped me avoid turning on too many boxes.',
+    title: 'The defaults feel less jumpy',
+    body: 'A free tool I tried before moved too sharply. These settings feel calmer, and someone on Discord helped me avoid filling the screen with boxes.',
   },
   'ZDY-2652206': {
-    title: 'I mostly use the map overlay',
-    body: 'I use the map overlay and light ESP. I leave aim assist off. It took about ten minutes to turn off the options I did not need.',
+    title: 'Map overlay is enough for me',
+    body: 'I use the map overlay with a little ESP and leave aim assist off. It took about ten minutes to switch off the extras I did not want.',
   },
   'ZDY-2626619': {
-    title: 'Following the checklist helped',
-    body: 'I rushed the steps the first time and it failed. I followed the full checklist on my second try, and that worked.',
+    title: 'Second try went better',
+    body: 'I rushed the setup the first time and it failed. I went back and followed the whole checklist. That did the trick.',
   },
   'ZDY-2601184': {
-    title: 'Status updates and support are reliable',
-    body: 'Other shops stopped replying during downtime. Here, the status page and Discord updates match. My saved settings and renewals have been easy so far.',
+    title: 'Updates have been consistent so far',
+    body: 'Other shops stopped replying when things were down. Here, the status page and Discord updates line up. My saved settings and renewals have been straightforward.',
   },
 };

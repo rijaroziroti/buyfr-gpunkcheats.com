@@ -1,5 +1,5 @@
 import { PRODUCT_BASE } from '../config/site';
-import { marathon_RAID_IMAGE_URLS } from './marathonImageUrls';
+import { fragpunk_RAID_IMAGE_URLS } from './fragpunkImageUrls';
 
 export interface ProductGalleryCard {
   id: string;
@@ -11,45 +11,45 @@ export interface ProductGalleryCard {
   href: string;
 }
 
-/** In-raid gallery cards on the Marathon products hub. */
+/** In-raid gallery cards on the FragPunk products hub. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'marathon-player-esp',
-    title: 'See nearby players',
-    image: marathon_RAID_IMAGE_URLS[0],
-    imageAlt: 'Marathon gameplay capture for player awareness',
-    tag: 'Vision',
+    id: 'fragpunk-player-esp',
+    title: 'Spot nearby players',
+    image: fragpunk_RAID_IMAGE_URLS[0],
+    imageAlt: 'FragPunk in-game view for nearby player awareness',
+    tag: 'Player markers',
     href: `${PRODUCT_BASE}lite/`,
     points: [
-      'Show nearby player markers and distance on screen.',
-      'Use different colors to tell teammates and opponents apart.',
-      'Turn off extra labels when the screen feels too busy.',
+      'See nearby player markers and their distance.',
+      'Use clear colors to tell teammates and opponents apart.',
+      'Hide extra labels if the screen starts to feel crowded.',
     ],
   },
   {
-    id: 'marathon-loot-esp',
-    title: 'Find loot and extraction',
-    image: marathon_RAID_IMAGE_URLS[1],
-    imageAlt: 'Marathon gameplay capture for loot and extraction routes',
-    tag: 'Loot',
+    id: 'fragpunk-loot-esp',
+    title: 'Keep track of loot and routes',
+    image: fragpunk_RAID_IMAGE_URLS[1],
+    imageAlt: 'FragPunk in-game view for loot and route awareness',
+    tag: 'Map awareness',
     href: `${PRODUCT_BASE}lite/`,
     points: [
-      'Mark useful loot so you can check fewer containers.',
-      'Keep your extraction route in view while you move.',
-      'Hide labels you do not need.',
+      'Keep useful loot information easy to find.',
+      'Check your route while you move through the map.',
+      'Turn off labels that do not help you.',
     ],
   },
   {
-    id: 'marathon-combat-aim',
-    title: 'Simple aim settings',
-    image: marathon_RAID_IMAGE_URLS[2],
-    imageAlt: 'Marathon gameplay capture for combat and aim settings',
-    tag: 'Combat',
+    id: 'fragpunk-combat-aim',
+    title: 'Adjust aim settings at your pace',
+    image: fragpunk_RAID_IMAGE_URLS[2],
+    imageAlt: 'FragPunk in-game view for combat settings',
+    tag: 'Aim settings',
     href: `${PRODUCT_BASE}pro/`,
     points: [
-      'Keep aim settings clear and easy to adjust.',
-      'Change one setting at a time so you can tell what helped.',
-      'Use aim controls and player markers as separate tools.',
+      'Start with the controls you understand.',
+      'Change one setting at a time and see how it feels.',
+      'Keep aim options separate from player markers.',
     ],
   },
 ];

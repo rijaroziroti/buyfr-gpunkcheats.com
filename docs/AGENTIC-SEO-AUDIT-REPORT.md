@@ -1,4 +1,4 @@
-# Agentic SEO Audit — cheats-marathon.net
+# Agentic SEO Audit — buyfragpunkcheats.com
 
 Generated: 2026-12-24
 

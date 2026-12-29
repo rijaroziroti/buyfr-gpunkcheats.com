@@ -2,15 +2,15 @@
  * Smoke-test production URLs (HTTP status + redirect loop guard).
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
-const base = (process.argv[2] ?? 'https://cheats-marathon.net').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://buyfragpunkcheats.com').replace(/\/$/, '');
 const expectedCanonicalOrigin = new URL(base).hostname.endsWith('.workers.dev')
-  ? 'https://cheats-marathon.net'
+  ? 'https://buyfragpunkcheats.com'
   : new URL(base).origin;
-const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/marathon-cheats/'];
+const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/fragpunk-cheats/'];
 const fetchOpts = {
   redirect: 'follow',
   headers: {
-    'User-Agent': 'cheats-marathon-verify-live/1.0',
+    'User-Agent': 'buyfragpunkcheats-verify-live/1.0',
     Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   },
   signal: AbortSignal.timeout(25_000),

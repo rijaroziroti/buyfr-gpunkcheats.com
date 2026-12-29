@@ -1,6 +1,6 @@
 /**
- * Fetch marathon Supabase library images:
- * - Hero masters (homepage carousel): marathon library — refresh when FORCE_WF_HERO_FETCH=1.
+ * Fetch fragpunk Supabase library images:
+ * - Hero masters (homepage carousel): fragpunk library — refresh when FORCE_WF_HERO_FETCH=1.
  * - Blog / product galleries: same library — refresh when FORCE_WF_BLOG_FETCH=1.
  */
 import fs from 'node:fs';
@@ -11,50 +11,50 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const blogDir = path.join(root, 'public', 'images', 'blog');
 const widths = [320, 400, 512, 640, 960];
 
-const marathon_BASE =
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/marathon';
+const fragpunk_BASE =
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/fragpunk';
 
 const MASTERS = {
-  tutorial: `${marathon_BASE}/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794008121990-ksd4fl-arctic-cheats-how-to-setup-marathon-cheats-full-tutorial-ajh5udvmfaa-873x491-.webp`,
-  arcS1: `${marathon_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866406963-t4fhr9-arcane-Marathon-s1.webp`,
-  arcS2: `${marathon_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866391955-mn4li4-arcane-Marathon-s2.webp`,
-  arcS3: `${marathon_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866372473-d20cm3-arcane-Marathon-s3.webp`,
-  arcS4: `${marathon_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866348754-97lv7p-arcane-Marathon-s4.webp`,
+  tutorial: `${fragpunk_BASE}/a0f5bd09-1a27-4419-abd8-b568665f8a40/1794008121990-ksd4fl-arctic-cheats-how-to-setup-fragpunk-cheats-full-tutorial-ajh5udvmfaa-873x491-.webp`,
+  arcS1: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866406963-t4fhr9-arcane-FragPunk-s1.webp`,
+  arcS2: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866391955-mn4li4-arcane-FragPunk-s2.webp`,
+  arcS3: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866372473-d20cm3-arcane-FragPunk-s3.webp`,
+  arcS4: `${fragpunk_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793866348754-97lv7p-arcane-FragPunk-s4.webp`,
 };
 
 const HERO_FETCH_ALT = {
-  tutorial: 'marathon cheat setup tutorial screenshot on PC',
-  arcS1: 'marathon in-raid ESP capture one',
-  arcS2: 'marathon in-raid ESP capture two',
-  arcS3: 'marathon in-raid ESP capture three',
-  arcS4: 'marathon in-raid ESP capture four',
+  tutorial: 'fragpunk cheat setup tutorial screenshot on PC',
+  arcS1: 'fragpunk in-raid ESP capture one',
+  arcS2: 'fragpunk in-raid ESP capture two',
+  arcS3: 'fragpunk in-raid ESP capture three',
+  arcS4: 'fragpunk in-raid ESP capture four',
 };
 
 /** Homepage hero carousel */
 const HERO_FETCH = [
-  { id: 'marathon-hero-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
-  { id: 'marathon-hero-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'marathon-hero-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'marathon-hero-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'marathon-hero-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
+  { id: 'fragpunk-hero-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
+  { id: 'fragpunk-hero-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
+  { id: 'fragpunk-hero-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
+  { id: 'fragpunk-hero-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
+  { id: 'fragpunk-hero-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
 ];
 
 /** Blogs, product slides — reuse hero masters */
 const BLOG_FETCH = [
-  { id: 'marathon-shot-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
-  { id: 'marathon-shot-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'marathon-shot-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'marathon-shot-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'marathon-shot-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
-  { id: 'marathon-shot-6', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
-  { id: 'marathon-shot-7', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
+  { id: 'fragpunk-shot-1', url: MASTERS.tutorial, alt: HERO_FETCH_ALT.tutorial },
+  { id: 'fragpunk-shot-2', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
+  { id: 'fragpunk-shot-3', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
+  { id: 'fragpunk-shot-4', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
+  { id: 'fragpunk-shot-5', url: MASTERS.arcS4, alt: HERO_FETCH_ALT.arcS4 },
+  { id: 'fragpunk-shot-6', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
+  { id: 'fragpunk-shot-7', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
 ];
 
 /** Products hub in-raid flip cards */
 const GALLERY_FETCH = [
-  { id: 'marathon-gallery-1', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
-  { id: 'marathon-gallery-2', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
-  { id: 'marathon-gallery-3', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
+  { id: 'fragpunk-gallery-1', url: MASTERS.arcS1, alt: HERO_FETCH_ALT.arcS1 },
+  { id: 'fragpunk-gallery-2', url: MASTERS.arcS2, alt: HERO_FETCH_ALT.arcS2 },
+  { id: 'fragpunk-gallery-3', url: MASTERS.arcS3, alt: HERO_FETCH_ALT.arcS3 },
 ];
 
 fs.mkdirSync(blogDir, { recursive: true });
@@ -143,7 +143,7 @@ let pruned = 0;
 for (const name of fs.readdirSync(blogDir)) {
   if (!/\.webp$/i.test(name)) continue;
   if (keep.has(name)) continue;
-  if (!name.startsWith('marathon-')) continue;
+  if (!name.startsWith('fragpunk-')) continue;
   fs.unlinkSync(path.join(blogDir, name));
   pruned++;
 }

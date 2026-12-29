@@ -1,5 +1,5 @@
 /**
- * Editorial pass: marathon voice, strip Lite/Pro tier talk from blog + forum blobs.
+ * Editorial pass: fragpunk voice, strip Lite/Pro tier talk from blog + forum blobs.
  * Does not touch page SEO, UI strings, or products.ts tier routes.
  */
 import fs from 'node:fs';
@@ -17,8 +17,8 @@ const FILES = [
 ];
 
 const REPLACEMENTS = [
-  [/marathon Pro/g, 'marathon Cheats'],
-  [/marathon Lite/g, 'marathon Cheats'],
+  [/fragpunk Pro/g, 'fragpunk Cheats'],
+  [/fragpunk Lite/g, 'fragpunk Cheats'],
   [/Lite vs Pro/gi, 'ESP vs bite assist'],
   [/lite vs pro/gi, 'ESP vs bite assist'],
   [/Lite\/Pro/g, 'main cheat'],
@@ -62,10 +62,10 @@ const REPLACEMENTS = [
   [/rifle and DMR/gi, 'carnivore bite range'],
   [/ADS/gi, 'sprint bite'],
   [/down-sight/gi, 'locked bite'],
-  [/play bf/gi, 'play marathon'],
-  [/play BF/gi, 'play marathon'],
-  [/product: "marathon Pro"/g, 'product: "marathon Cheats"'],
-  [/productHref: "\/products\/marathon-cheats\/pro\/"/g, 'productHref: "/products/marathon-cheats/"'],
+  [/play bf/gi, 'play fragpunk'],
+  [/play BF/gi, 'play fragpunk'],
+  [/product: "fragpunk Pro"/g, 'product: "fragpunk Cheats"'],
+  [/productHref: "\/products\/fragpunk-cheats\/pro\/"/g, 'productHref: "/products/fragpunk-cheats/"'],
   [/bought pro after/gi, 'bought access after'],
   [/pub conquest/gi, 'pub official'],
   [/in conquest/gi, 'on official'],

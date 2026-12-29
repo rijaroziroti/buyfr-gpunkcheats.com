@@ -49,7 +49,7 @@ Raw JSON:
 ## Re-run
 
 ```bash
-cd cheats-marathon.net-main/source
+cd buyfragpunkcheats.com-main/source
 npm run build
 npm run preview -- --port 4173
 node scripts/run-lighthouse.mjs after

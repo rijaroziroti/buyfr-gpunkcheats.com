@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("marathon cheat products hub", ROUTES.products);
-const productsHubAlt = link("main marathon products catalog", ROUTES.products);
+const productsHub = link("fragpunk cheat products hub", ROUTES.products);
+const productsHubAlt = link("main fragpunk products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("marathon skin changer", "/go/skin-changer/");
+const skin = link("fragpunk skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("marathon buy guides archive", ROUTES.blog);
+const blog = link("fragpunk buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
 const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "marathon cheats features guide",
+  "fragpunk cheats features guide",
   blogPostPath("features"),
 );
-const guideLiteVsPro = link("Runner abilities and roles guide", blogPostPath("lite-vs-pro"));
+const guideRunnerRoles = link("Runner abilities and roles guide", blogPostPath("runner-roles"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "marathon patch day checklist",
+  "fragpunk patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a marathon cheat subscription worth it",
+  "is a fragpunk cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -89,9 +89,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if marathon cheats are online?",
+    q: "Where do I check if fragpunk cheats are online?",
     a: a(
-      "The status line is on cheats-marathon.net and in the Discord #status channel. Always check it after a marathon update, a major patch, or a anti-cheat update.",
+      "The status line is on buyfragpunkcheats.com and in the Discord #status channel. Always check it after a fragpunk update, a major patch, or a anti-cheat update.",
     ),
   },
   {
@@ -100,16 +100,16 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching marathon, and start the loader before the game so anti-cheat sees a clean launch order.",
+      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching fragpunk, and start the loader before the game so anti-cheat sees a clean launch order.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using marathon cheats?",
+    q: "Can I get banned using FragPunk cheats?",
     a: a(
-      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and marathon bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
+      "Our cheats are regularly maintained to keep up with game updates, and we work to minimize detection risks. The HWID spoofer provides an additional layer of protection against hardware bans. However, no cheat or spoofer is 100% undetectable, and bans are always possible.",
     ),
   },
   {
@@ -118,7 +118,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "marathon on Windows PC for PC, Windows 10/11 64-bit only. marathon console editions, macOS and Linux are not supported.",
+      "fragpunk on Windows PC for PC, Windows 10/11 64-bit only. fragpunk console editions, macOS and Linux are not supported.",
     ),
   },
   {
@@ -135,13 +135,13 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("marathon Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("fragpunk Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is marathon ESP and what does it show?",
+    q: "What is fragpunk ESP and what does it show?",
     a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add aim assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
     scopes: ["lite", "pro"],
   },
@@ -180,23 +180,23 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "no-aim timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does aim timing assist work in marathon?",
+    q: "How does aim timing assist work in fragpunk?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
   {
-    id: "rank-lite-vs-pro",
+    id: "match-prep",
     topic: "plans",
     icon: "faqRankTiers",
-    q: "How do you rank Lite vs Pro?",
-    a: `${lite} is listed for awareness features; ${pro} adds aim controls. Cosmetics and utilities may have separate terms. Compare the current module lists in ${guideLiteVsPro} and confirm availability before checkout.`,
+    q: "What should I check before a FragPunk match?",
+    a: `Check your controls, game version, and current status notes after an update. For team roles, read ${guideRunnerRoles} and pick one job to focus on this match. Change one setting at a time so you can tell what helped.`,
   },
   {
     id: "elite-slots",
     topic: "plans",
     icon: "faqEliteSlots",
-    q: "When are Pro checkout slots limited?",
-    a: `Availability can change after game updates. Ask support whether Pro access is currently available before checkout, and read ${guideLiteVsPro}.`,
+    q: "When can product access be unavailable?",
+    a: `A game update can pause access while compatibility is checked. Read the current status page and ask support if you need help understanding an update notice.`,
     scopes: ["pro"],
   },
   {
@@ -210,9 +210,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are marathon cheats guaranteed?",
+    q: "Are fragpunk cheats guaranteed?",
     a: a(
-      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each marathon update and understand the account risk before use.",
+      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each fragpunk update and understand the account risk before use.",
     ),
   },
   {
@@ -237,7 +237,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "safety",
     icon: "faqHwidWhen",
     q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Windows PC account with marathon, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Windows PC account with fragpunk, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: "ugc-what",
@@ -252,22 +252,22 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqSkinChanger",
     q: "Does Skin unlock modify my Windows PC inventory?",
-    a: `${skin} previews character skins and cosmetics, decals and cosmetic packs locally on your client. Other players see your real inventory. Skin unlock ships with ${pro}, see the ${guideLiteVsPro} for what is included.`,
+    a: `${skin} previews character skins and cosmetics locally on your client. Other players see your real inventory. Check the current product page for supported items and setup details.`,
     scopes: ["pro"],
   },
   {
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the marathon install?",
-    a: `marathon Cheats runs external with cloud config sync, no files are written into the marathon install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the fragpunk install?",
+    a: `fragpunk Cheats runs external with cloud config sync, no files are written into the fragpunk install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as marathon cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid marathon cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as fragpunk cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid fragpunk cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -279,7 +279,7 @@ export const siteFaqs: SiteFaqItem[] = [
   {
     id: "compare-plans",
     topic: "plans",
-    icon: "faqComparePlans",
+    icon: "faqStatus",
     q: "Where do I compare plans side by side?",
     a: `Each cheat tier page includes a compare table. This FAQ page collects product, cheat and blog answers in one place, and the ${guideFeatures} maps every module to a tier.`,
   },
@@ -296,16 +296,16 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqWhoPro",
     q: "Who should buy Pro?",
-    a: `Buyers who need aim controls alongside player-awareness features should compare ${guideLiteVsPro} and confirm current availability before opening ${proPage}.`,
+    a: `If you want aim controls, review the current feature list and status before opening ${proPage}. The ${guideFeatures} explains how awareness and aim settings serve different purposes.`,
     scopes: ["pro"],
   },
   {
     id: "anti-cheat-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or marathon update?",
+    q: "What should I do after a anti-cheat or fragpunk update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new marathon version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new fragpunk version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
@@ -313,7 +313,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "setup",
     icon: "faqEacUpdate",
     q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify marathon files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    a: `Not necessarily. Verify fragpunk files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,7 +321,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and marathon client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and fragpunk client build. Staff walk through loader setup live.",
     ),
   },
   {
@@ -329,7 +329,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqServerModes",
     q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which marathon modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    a: `Mode compatibility can change. Ask support which fragpunk modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private marathon cheats?",
+    q: "What are private fragpunk cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. marathon Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. fragpunk Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "marathon topics",
-    title: "Browse marathon cheat answers by category",
+    eyebrow: "fragpunk topics",
+    title: "Browse fragpunk cheat answers by category",
     subtitle:
-      "Filter marathon plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter fragpunk plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -430,7 +430,7 @@ export function getProductFaqs(
   );
   const scoped = siteFaqs.filter((f) => f.scopes?.includes(slug));
   const tierCompare = siteFaqs.filter((f) =>
-    ["rank-lite-vs-pro", "compare-plans", "undetected", "anti-cheat-update"].includes(
+    ["compare-plans", "undetected", "anti-cheat-update"].includes(
       f.id,
     ),
   );
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate marathon cheats from cheats-marathon.net tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate fragpunk cheats from buyfragpunkcheats.com tiers, and carries ban risk.",
       ),
     },
     {
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each marathon update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each fragpunk update or major patch.",
       ),
     },
   ],
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-anti-cheat",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a marathon patch?",
+      q: "How fast do builds update after a fragpunk patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
@@ -540,7 +540,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     topic: "blog",
     icon: "faqBlogDefault1",
     q: "Are blog guides official product documentation?",
-    a: `Articles explain workflows and link to Lite and Pro and the ${link("checkout-ready products overview", ROUTES.products)}. Feature lists on product pages are authoritative for checkout.`,
+    a: `Articles explain game settings and setup steps. For current product details, open the ${link("checkout-ready products overview", ROUTES.products)}.`,
   },
   {
     id: "blog-default-2",
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after marathon update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after fragpunk update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -740,12 +740,12 @@ export const compareRows = [
 
 const productsHubPageFaqs: SiteFaqItem[] = [
   {
-    id: "hub-lite-vs-pro",
+    id: "hub-after-update",
     topic: "plans",
     icon: "faqComparePlans",
-    q: "What is the difference between Lite and Pro?",
+    q: "What should I check before using a cheat after a game update?",
     a: a(
-      "Lite is for seeing the raid: player ESP, loot labels, and map overlay. Pro includes everything in Lite plus soft aim and combat settings. Pick Lite if you only want awareness and extracts. Pick Pro if you want aim help in the same package.",
+      "Check the status page for your product first. Wait until it shows Online, read the compatibility notes, then follow the portal setup steps. Start with the recommended settings and contact support if anything is unclear.",
     ),
   },
   {
@@ -761,9 +761,9 @@ const productsHubPageFaqs: SiteFaqItem[] = [
     id: "hub-utilities-separate",
     topic: "products",
     icon: "faqHwidWhen",
-    q: "Are HWID Spoofer and UGC sold with Lite or Pro?",
+    q: "Are HWID Spoofer and UGC included with a FragPunk product?",
     a: a(
-      "No. Lite and Pro are raid modules (ESP and aim). HWID Spoofer, UGC appeal tools, skin preview, and Cloud DMA are separate utilities with their own listings. Buy them only if your issue is hardware, appeals, or cosmetics—not as a substitute for a cheat tier.",
+      "No. HWID Spoofer, UGC appeal tools, skin preview, and Cloud DMA are separate utilities with their own listings. Check each product page for its purpose, requirements, and current availability.",
     ),
   },
   {
@@ -784,7 +784,7 @@ const blogHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBlogGuideStart",
     q: "Where should I start on the guides page?",
     a: a(
-      "Read What Are marathon Cheats and the Lite vs Pro guide first—they explain tiers and risk in plain language. Then open ESP, patch-day, or settings articles based on whether you care about vision, updates, or controls.",
+      "Start with the basic FragPunk guide, then open the settings, aim practice, or patch-day article that matches your question. Each guide focuses on one topic and links to related help.",
     ),
   },
   {
@@ -841,7 +841,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqExternalLoader",
     q: "The game or loader will not start—what should I send support?",
     a: a(
-      "Copy the full error message, verify marathon files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
+      "Copy the full error message, verify fragpunk files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
     ),
   },
   {
@@ -850,7 +850,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBanRisk",
     q: "Can support guarantee my account is safe?",
     a: a(
-      "No. Third-party tools always carry ban risk on official servers. Support helps with delivery, setup, and documented recovery workflows—they cannot promise immunity or reverse a platform penalty.",
+      "Our team regularly updates the cheats to keep up with anti-cheat changes. Using an HWID spoofer adds another layer of protection against hardware bans. However, no support team can guarantee complete account safety or zero ban risk.",
     ),
   },
 ];
@@ -881,18 +881,18 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     id: "reviews-filter",
     topic: "products",
     icon: "faqComparePlans",
-    q: "How do I find reviews for Lite or Pro only?",
+    q: "How do I find reviews for a specific product?",
     a: a(
-      "Use the product filters above the review grid. Choose marathon cheats for general tier feedback, or filter by HWID Spoofer and UGC when you care about utilities. Star filters narrow by rating.",
+      "Use the product filters above the review grid. Choose fragpunk cheats for general tier feedback, or filter by HWID Spoofer and UGC when you care about utilities. Star filters narrow by rating.",
     ),
   },
   {
     id: "reviews-trust",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Are these reviews guarantees for my account?",
+    q: "Are these reviews a guarantee for your account?",
     a: a(
-      "No. Reviews describe one person’s setup experience. Ban risk, patch timing, and PC setup still vary. Read the review policy link on this page and check status before you buy.",
+      "These reviews are based on customer experiences, and many users report smooth use without issues. Every account is different, though, so we cannot guarantee the same results for everyone.",
     ),
   },
   {

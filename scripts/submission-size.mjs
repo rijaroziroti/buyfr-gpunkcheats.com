@@ -12,7 +12,7 @@ const SKIP_DIRS = new Set([
   'dist',
   '.astro',
   '.git',
-  'marathon-submission.zip',
+  'fragpunk-submission.zip',
 ]);
 
 let total = 0;

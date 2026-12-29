@@ -1,8 +1,8 @@
-# cheats-marathon.net — marathon Cheats
+# buyfragpunkcheats.com — fragpunk Cheats
 
-Storefront for **marathon** on Windows PC: product information, guides, reviews, and availability updates.
+Storefront for **fragpunk** on Windows PC: product information, guides, reviews, and availability updates.
 
-- **Domain:** [cheats-marathon.net](https://cheats-marathon.net)
+- **Domain:** [buyfragpunkcheats.com](https://buyfragpunkcheats.com)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` → static output in `dist/`
 - **QA:** `npm run qa:full` (build + SEO/indexing checks)
