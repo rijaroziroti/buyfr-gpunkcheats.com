@@ -1,4 +1,4 @@
-# buyfragpunkcheats.com — fragpunk Cheats
+# buyfr-gpunkcheats.com â€” FragPunk Cheats
 
 Storefront for **fragpunk** on Windows PC: product information, guides, reviews, and availability updates.
 
